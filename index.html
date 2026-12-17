@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Oxford Radar — Editorial Headington Guide &amp; Event Almanac</title>
+  <title>Oxford Radar — Headington Social &amp; Event Guide</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Real-Photo Oxford Masthead -->
-  <header class="masthead">
-    <div class="masthead-photo" aria-hidden="true"></div>
-    <div class="masthead-scrim" aria-hidden="true"></div>
+  <!-- Full-Page Ambient Christ Church Meadow Backdrop -->
+  <div class="meadow-canvas" aria-hidden="true"></div>
+  <div class="meadow-atmosphere" aria-hidden="true"></div>
 
+  <!-- Seamless Oxford Masthead (dissolves directly into the Meadow backdrop) -->
+  <header class="masthead">
     <div class="container masthead-inner">
       <div class="masthead-copy">
         <div class="eyebrow-row">
@@ -26,29 +27,24 @@
         </div>
         <h1>Oxford <em>Radar</em></h1>
         <p class="masthead-lead">
-          Your visual guide to <strong>AI &amp; robotics talks</strong>, <strong>open art galleries</strong>,
-          <strong>pottery &amp; library craft clubs</strong>, <strong>walks &amp; yoga</strong>, and <strong>social Oxford</strong> — mapped from Headington.
+          Your visual Oxford guide to <strong>AI &amp; robotics talks</strong>, <strong>open galleries</strong>,
+          <strong>pottery &amp; library craft clubs</strong>, <strong>meadow walks &amp; yoga</strong>, and <strong>social clubs</strong> — mapped from Headington.
         </p>
         <div class="masthead-actions">
           <a class="btn btn-glass" href="data/oxford-radar.ics" download="oxford-radar.ics">
             📅 Subscribe Calendar (.ics)
           </a>
-          <button class="btn btn-amber" id="exportSavedBtn" type="button">
+          <button class="btn btn-emerald" id="exportSavedBtn" type="button">
             ★ Export My Plan (<span id="savedCountTop">0</span>)
           </button>
         </div>
       </div>
-
-      <figure class="masthead-postcard">
-        <img src="assets/img/hero-oxford.jpg" alt="Radcliffe Camera in central Oxford" />
-        <figcaption>Radcliffe Camera · 15 min from Headington via 400/U1</figcaption>
-      </figure>
     </div>
   </header>
 
   <main class="container main-wrap">
     <!-- 2027 Year-at-a-Glance Ribbon + Milestones -->
-    <section class="panel year-panel" aria-labelledby="yearRibbonTitle">
+    <section class="glass-panel year-panel" aria-labelledby="yearRibbonTitle">
       <div class="panel-head">
         <div>
           <h2 id="yearRibbonTitle">2027 at a Glance — Never Miss September Again</h2>
@@ -60,10 +56,10 @@
       <div class="milestones-strip" id="milestonesGrid"></div>
     </section>
 
-    <!-- Real-Photo Category Showcase -->
+    <!-- Seamless Photo Category Showcase -->
     <section class="photo-categories" aria-label="Explore by visual category">
       <button class="pcat active" data-cat="all" type="button">
-        <img src="assets/img/hero-oxford.jpg" alt="Radcliffe Camera, Oxford" loading="lazy" />
+        <img src="assets/img/bg-christ-church-meadow.jpg" alt="Christ Church Meadow, Oxford" loading="lazy" />
         <div class="pcat-overlay"></div>
         <div class="pcat-text">
           <span class="pcat-title">Everything</span>
@@ -136,7 +132,7 @@
     </section>
 
     <!-- Proximity from Headington + Time-of-Week Controls -->
-    <section class="panel map-controls-panel">
+    <section class="glass-panel map-controls-panel">
       <div class="oxford-map-strip" aria-label="Oxford neighbourhood travel filter from Headington">
         <div class="map-header">
           <span class="map-title">🗺️ Distance from Headington (OX3)</span>
@@ -191,7 +187,7 @@
     <section id="boardView" class="view-panel" aria-live="polite"></section>
 
     <section id="calendarView" class="view-panel hidden" aria-live="polite">
-      <div class="panel">
+      <div class="glass-panel">
         <div class="cal-header">
           <button class="btn btn-outline" id="prevMonthBtn" type="button">← Prev</button>
           <h2 id="calMonthTitle">January 2027</h2>

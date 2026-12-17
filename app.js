@@ -455,7 +455,7 @@ function openEventModal(eventId) {
       📍 ${escapeHtml(ev.venue)}<br />
       🚌 ${escapeHtml(ev.travel_from_headington)} · 💷 ${escapeHtml(ev.cost_label)}
     </p>
-    <p style="background:var(--stone);padding:12px;border-radius:10px;border:1px solid var(--line);margin:0 0 16px;">
+    <p style="background:rgba(19,64,116,0.06);padding:12px;border-radius:12px;border:1px solid var(--line);margin:0 0 16px;">
       <strong>Planning note:</strong> ${escapeHtml(ev.plan_tip)}
     </p>
     <div class="tile-actions">
