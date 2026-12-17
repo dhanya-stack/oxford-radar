@@ -7,7 +7,7 @@ X-WR-CALNAME:Oxford Radar (AI, Robotics, Pottery & Art)
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-01-05@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Headington Library — Language Café
@@ -17,7 +17,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-01-06@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -27,7 +27,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-01-07@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -37,7 +37,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-01-07@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Botley Library — Adult Craft Club
@@ -47,7 +47,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-01-07@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Headington Library — The Thursday Library Club
@@ -57,7 +57,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-01-12@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Headington Library — Language Café
@@ -67,7 +67,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:brookes-computing-leadership-2027-01-12@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The Big Computing Leadership Conference 2027
@@ -77,7 +77,7 @@ URL:https://www.brookes.ac.uk/about-brookes/events
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-01-14@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -87,7 +87,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-01-14@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Botley Library — Adult Craft Club
@@ -97,7 +97,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-01-14@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Headington Library — The Thursday Library Club
@@ -107,7 +107,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-01-19@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Headington Library — Language Café
@@ -117,7 +117,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:clayhouse-jan-2027-course@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270121
 SUMMARY:Oxford Clayhouse — Spring All-Levels Pottery Courses Start
@@ -127,7 +127,7 @@ URL:https://www.oxfordclayhouse.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-01-20@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -137,7 +137,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-01-21@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -147,7 +147,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-01-21@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Botley Library — Adult Craft Club
@@ -157,7 +157,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-01-21@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Headington Library — The Thursday Library Club
@@ -167,7 +167,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-01-26@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Headington Library — Language Café
@@ -177,7 +177,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:brookes-research-panel-2027-01-27@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Research Student Life Panel Discussion (Headington / Hybrid)
@@ -187,7 +187,7 @@ URL:https://www.brookes.ac.uk/about-brookes/events
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-01-28@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -197,7 +197,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-01-28@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Botley Library — Adult Craft Club
@@ -207,7 +207,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-01-28@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Headington Library — The Thursday Library Club
@@ -217,7 +217,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-02-02@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Headington Library — Language Café
@@ -227,7 +227,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-02-03@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -237,7 +237,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-02-04@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -247,7 +247,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-02-04@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Botley Library — Adult Craft Club
@@ -257,7 +257,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-02-04@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Headington Library — The Thursday Library Club
@@ -267,7 +267,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-02-09@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Headington Library — Language Café
@@ -277,7 +277,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-02-11@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -287,7 +287,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-02-11@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Botley Library — Adult Craft Club
@@ -297,7 +297,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-02-11@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Headington Library — The Thursday Library Club
@@ -307,7 +307,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-02-16@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Headington Library — Language Café
@@ -317,7 +317,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-02-17@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -327,7 +327,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-02-18@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -337,7 +337,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-02-18@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Botley Library — Adult Craft Club
@@ -347,7 +347,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-02-18@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Headington Library — The Thursday Library Club
@@ -357,7 +357,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-02-23@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Headington Library — Language Café
@@ -367,7 +367,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-02-25@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -377,7 +377,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-02-25@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Botley Library — Adult Craft Club
@@ -387,7 +387,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-02-25@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Headington Library — The Thursday Library Club
@@ -397,7 +397,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-03-03@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -407,7 +407,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-artweeks-2027-oxford@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270517
 SUMMARY:Oxfordshire Artweeks — Oxford City Open Studios
@@ -417,7 +417,7 @@ URL:https://www.artweeks.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-ox-openday-june-2027@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Oxford University Open Day (Summer Day 1)
@@ -427,7 +427,7 @@ URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-ox-openday-july-2027@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Oxford University Open Day (Summer Day 2)
@@ -437,7 +437,7 @@ URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-open-doors-sept-2027@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
 SUMMARY:Oxford Open Doors 2027 (Centenary Weekend Watch)
@@ -447,7 +447,7 @@ URL:https://www.oxfordpreservation.org.uk/oxford-open-doors
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-ox-openday-sept-2027@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:Oxford University Open Day (September)
@@ -457,7 +457,7 @@ URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-if-oxford-oct-2027@oxford-radar.local
-DTSTAMP:20261217T165136Z
+DTSTAMP:20261217T170136Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271101
 SUMMARY:IF Oxford — Science & Ideas Festival
