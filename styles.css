@@ -221,25 +221,26 @@ h1, h2, h3 {
 /* 2027 Year Ribbon */
 .year-ribbon {
   display: grid;
-  grid-template-columns: repeat(10, minmax(72px, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(10, minmax(60px, 1fr));
+  gap: 6px;
   overflow-x: auto;
-  padding-bottom: 6px;
+  padding-bottom: 4px;
   margin-bottom: 16px;
 }
 
 .month-pill {
   border: 1px solid var(--line);
   background: var(--stone);
-  border-radius: 12px;
-  padding: 9px 8px;
+  border-radius: 11px;
+  padding: 8px 7px;
   text-align: left;
   cursor: pointer;
   font-family: inherit;
   transition: border-color 0.14s ease, transform 0.14s ease;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 4px;
+  min-width: 0;
 }
 
 .month-pill:hover { transform: translateY(-2px); border-color: var(--oxford-teal); }
@@ -320,6 +321,8 @@ h1, h2, h3 {
   color: #ffffff;
   padding: 2px 8px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .milestone-date-label {
@@ -723,7 +726,7 @@ h1, h2, h3 {
 
 .cal-weekdays, .cal-grid {
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 7px;
 }
 
@@ -737,6 +740,8 @@ h1, h2, h3 {
 
 .cal-cell {
   min-height: 98px;
+  min-width: 0;
+  overflow: hidden;
   background: var(--stone);
   border: 1px solid var(--line);
   border-radius: 12px;
