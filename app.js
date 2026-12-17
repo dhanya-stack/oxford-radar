@@ -4,7 +4,7 @@ const MONTHS_2027 = [
   { idx: 0, short: "JAN", tag: "Move-in" },
   { idx: 1, short: "FEB", tag: "Hilary Talks" },
   { idx: 2, short: "MAR", tag: "Spring Craft" },
-  { idx: 3, short: "APR", tag: "Easter Term" },
+  { idx: 3, short: "APR", tag: "Walks & Art" },
   { idx: 4, short: "MAY", tag: "Artweeks" },
   { idx: 5, short: "JUN", tag: "Open Day 30" },
   { idx: 6, short: "JUL", tag: "Open Day 1" },
@@ -13,14 +13,27 @@ const MONTHS_2027 = [
   { idx: 9, short: "OCT", tag: "IF Oxford" },
 ];
 
+const CATEGORY_LABELS = {
+  tech: "AI, Robotics & Eng",
+  art: "Open Galleries & Art",
+  craft: "Pottery & Libraries",
+  walks: "Walks & Hikes",
+  fitness: "Yoga, Running & Gym",
+  social: "Cinema, Books & Social",
+  milestone: "Annual Milestone",
+};
+
 const state = {
   events: [],
   hubs: [],
   health: null,
+  credits: [],
   generatedAt: null,
   cat: "all",
   area: "all",
-  monthFilter: null, // null or "2027-01" etc.
+  slot: "all",
+  freeOnly: false,
+  monthFilter: null,
   view: "board",
   search: "",
   savedIds: new Set(loadSavedIds()),
@@ -93,24 +106,22 @@ function isNewEvent(ev) {
 }
 
 function categoryMeta(ev) {
-  if (ev.kind === "milestone") return { label: "Annual Milestone", cls: "milestone" };
-  if (ev.category === "tech") return { label: "AI, Robotics & Eng", cls: "tech" };
-  if (ev.category === "craft") return { label: "Pottery & Craft", cls: "craft" };
-  return { label: "Art & Museums", cls: "art" };
+  if (ev.kind === "milestone") return { label: CATEGORY_LABELS.milestone, cls: "milestone" };
+  const cls = CATEGORY_LABELS[ev.category] ? ev.category : "art";
+  return { label: CATEGORY_LABELS[cls], cls };
 }
 
 function shortTravelBadge(ev) {
-  if (ev.area === "headington") return "🚶 Walk in Headington";
+  if (ev.area === "headington") return "🚶 In Headington";
   if (ev.area === "east") return "🚲 10m East Oxford";
-  if (ev.area === "central") return "🚌 15m Central / Sci Area";
-  if (ev.area === "west") return "🚌 25m Botley (400 bus)";
+  if (ev.area === "central") return "🚌 15m Central";
+  if (ev.area === "west") return "🚌 25m Botley";
   return "🚌 Oxford City";
 }
 
-function truncateText(text, maxLen = 88) {
+function truncateText(text, maxLen = 82) {
   const clean = String(text ?? "").trim();
-  if (clean.length <= maxLen) return clean;
-  return clean.slice(0, maxLen).trimEnd() + "…";
+  return clean.length <= maxLen ? clean : clean.slice(0, maxLen).trimEnd() + "…";
 }
 
 function escapeIcsText(val) {
@@ -126,7 +137,7 @@ function downloadIcsForEvents(events, filename) {
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Oxford Radar//Headington Visual Planner//EN",
+    "PRODID:-//Oxford Radar//Headington Editorial Planner//EN",
     "CALSCALE:GREGORIAN",
   ];
   for (const ev of events) {
@@ -161,13 +172,15 @@ function downloadIcsForEvents(events, filename) {
 }
 
 function matchesFilters(ev) {
-  if (state.cat === "tech" && ev.category !== "tech") return false;
-  if (state.cat === "craft" && ev.category !== "craft") return false;
-  if (state.cat === "art" && ev.category !== "art") return false;
-  if (state.cat === "free" && ev.cost_tier !== "free") return false;
-  if (state.cat === "saved" && !state.savedIds.has(ev.id)) return false;
+  if (state.cat === "saved") {
+    if (!state.savedIds.has(ev.id)) return false;
+  } else if (state.cat !== "all" && ev.category !== state.cat) {
+    return false;
+  }
 
+  if (state.freeOnly && ev.cost_tier !== "free") return false;
   if (state.area !== "all" && ev.area !== state.area) return false;
+  if (state.slot !== "all" && ev.time_slot !== state.slot) return false;
   if (state.monthFilter && !ev.start_date.startsWith(state.monthFilter)) return false;
 
   if (state.search) {
@@ -178,12 +191,14 @@ function matchesFilters(ev) {
 }
 
 function renderCategoryCounts() {
-  const events = state.events;
-  document.getElementById("countAll").textContent = `${events.length} events`;
-  document.getElementById("countTech").textContent = `${events.filter((e) => e.category === "tech").length} talks & tech`;
-  document.getElementById("countCraft").textContent = `${events.filter((e) => e.category === "craft").length} sessions`;
-  document.getElementById("countArt").textContent = `${events.filter((e) => e.category === "art").length} shows & art`;
-  document.getElementById("countFree").textContent = `${events.filter((e) => e.cost_tier === "free").length} free`;
+  const evs = state.events;
+  document.getElementById("countAll").textContent = `${evs.length} events`;
+  document.getElementById("countTech").textContent = `${evs.filter((e) => e.category === "tech").length} talks`;
+  document.getElementById("countArt").textContent = `${evs.filter((e) => e.category === "art").length} shows`;
+  document.getElementById("countCraft").textContent = `${evs.filter((e) => e.category === "craft").length} sessions`;
+  document.getElementById("countWalks").textContent = `${evs.filter((e) => e.category === "walks").length} routes`;
+  document.getElementById("countFitness").textContent = `${evs.filter((e) => e.category === "fitness").length} sessions`;
+  document.getElementById("countSocial").textContent = `${evs.filter((e) => e.category === "social").length} meetups`;
   document.getElementById("countSaved").textContent = `${state.savedIds.size} saved`;
   document.getElementById("savedCountTop").textContent = String(state.savedIds.size);
 }
@@ -195,24 +210,20 @@ function renderYearRibbon() {
   ribbon.innerHTML = MONTHS_2027.map((m) => {
     const ym = `2027-${String(m.idx + 1).padStart(2, "0")}`;
     const list = state.events.filter((e) => e.start_date.startsWith(ym));
-    const hasTech = list.some((e) => e.category === "tech");
-    const hasCraft = list.some((e) => e.category === "craft");
-    const hasArt = list.some((e) => e.category === "art");
-    const hasMilestone = list.some((e) => e.kind === "milestone");
     const isActive = state.monthFilter === ym;
+
+    const dots = [];
+    if (list.some((e) => e.category === "tech")) dots.push(`<span class="mdot mdot-tech"></span>`);
+    if (list.some((e) => e.category === "art")) dots.push(`<span class="mdot mdot-art"></span>`);
+    if (list.some((e) => e.category === "craft")) dots.push(`<span class="mdot mdot-craft"></span>`);
+    if (list.some((e) => e.category === "walks")) dots.push(`<span class="mdot mdot-walks"></span>`);
+    if (list.some((e) => e.category === "fitness")) dots.push(`<span class="mdot mdot-fitness"></span>`);
+    if (list.some((e) => e.kind === "milestone")) dots.push(`<span class="mdot mdot-milestone"></span>`);
 
     return `
       <button class="month-pill ${isActive ? "active" : ""}" data-month="${ym}" type="button">
-        <div class="month-pill-top">
-          <span>${m.short}</span>
-          <span>${list.length}</span>
-        </div>
-        <div class="month-dots">
-          ${hasTech ? `<span class="mdot mdot-tech" title="AI & Tech"></span>` : ""}
-          ${hasCraft ? `<span class="mdot mdot-craft" title="Pottery & Craft"></span>` : ""}
-          ${hasArt ? `<span class="mdot mdot-art" title="Art & Museums"></span>` : ""}
-          ${hasMilestone ? `<span class="mdot mdot-milestone" title="Annual Milestone"></span>` : ""}
-        </div>
+        <div class="month-pill-top"><span>${m.short}</span><span>${list.length}</span></div>
+        <div class="month-dots">${dots.join("")}</div>
         <span class="month-tag">${escapeHtml(m.tag)}</span>
       </button>
     `;
@@ -228,46 +239,52 @@ function renderMilestones() {
     const diff = daysBetween(today, parseIsoDate(ev.start_date));
     const countdown = diff > 0 ? `In ${diff}d` : diff === 0 ? "Today" : "Passed";
     const isSaved = state.savedIds.has(ev.id);
+    const img = ev.image || "assets/img/cat-milestone.jpg";
     return `
       <article class="milestone-tile">
-        <div>
-          <div class="milestone-tile-top">
-            <span class="countdown-pill">${escapeHtml(countdown)}</span>
-            <span class="milestone-date-label">${escapeHtml(formatDateRange(ev.start_date, ev.end_date))}${ev.date_tentative ? " (TBC)" : ""}</span>
-          </div>
-          <h3>${escapeHtml(ev.title)}</h3>
+        <div class="milestone-img-wrap">
+          <img src="${escapeHtml(img)}" alt="${escapeHtml(ev.title)}" loading="lazy" />
+          <span class="countdown-pill">${escapeHtml(countdown)}</span>
+          <span class="milestone-date-label">${escapeHtml(formatDateRange(ev.start_date, ev.end_date))}${ev.date_tentative ? " (TBC)" : ""}</span>
         </div>
-        <div class="tile-actions">
-          <button class="mini-btn grow ${isSaved ? "saved" : ""}" data-save="${escapeHtml(ev.id)}" type="button">${isSaved ? "★ Planned" : "☆ Plan"}</button>
-          <button class="mini-btn" data-open="${escapeHtml(ev.id)}" type="button">Info</button>
-          <button class="mini-btn" data-ics="${escapeHtml(ev.id)}" type="button">+.ics</button>
+        <div class="milestone-body">
+          <h3>${escapeHtml(ev.title)}</h3>
+          <div class="tile-actions">
+            <button class="mini-btn grow ${isSaved ? "saved" : ""}" data-save="${escapeHtml(ev.id)}" type="button">${isSaved ? "★ Planned" : "☆ Plan"}</button>
+            <button class="mini-btn" data-open="${escapeHtml(ev.id)}" type="button">Info</button>
+            <button class="mini-btn" data-ics="${escapeHtml(ev.id)}" type="button">+.ics</button>
+          </div>
         </div>
       </article>
     `;
   }).join("");
 }
 
-function renderPosterCard(ev) {
+function renderPosterCard(ev, idx = 0) {
   const parts = formatDateParts(ev.start_date);
   const meta = categoryMeta(ev);
   const isSaved = state.savedIds.has(ev.id);
+  const img = ev.image || "assets/img/hero-oxford.jpg";
   const freeChip = ev.cost_tier === "free" ? `<span class="tag-chip tag-free">FREE</span>` : `<span class="tag-chip">${escapeHtml(ev.cost_label)}</span>`;
   const newChip = isNewEvent(ev) ? `<span class="tag-chip tag-new">NEW</span>` : "";
+  const delay = Math.min(idx * 25, 220);
 
   return `
-    <article class="poster-card">
-      <div class="poster-banner banner-${meta.cls}">
+    <article class="poster-card" style="animation-delay:${delay}ms">
+      <div class="poster-media">
+        <img src="${escapeHtml(img)}" alt="${escapeHtml(ev.title)}" loading="lazy" />
+        <div class="poster-media-scrim"></div>
         <div class="date-tearoff">
           <span class="mon">${escapeHtml(parts.mon)}</span>
           <span class="day">${escapeHtml(parts.day)}</span>
           <span class="dow">${escapeHtml(parts.dow)}</span>
         </div>
-        <div class="banner-right">
-          <span class="banner-cat">${escapeHtml(meta.label)}</span>
-          <div class="banner-tags">
-            ${newChip}
-            ${freeChip}
-          </div>
+        <div class="media-top-right">
+          ${newChip}
+          ${freeChip}
+        </div>
+        <div class="media-bottom-cat">
+          <span>${escapeHtml(meta.label)}</span>
         </div>
       </div>
 
@@ -277,7 +294,7 @@ function renderPosterCard(ev) {
           <span class="vpill">${escapeHtml(shortTravelBadge(ev))}</span>
           <span class="vpill">⏰ ${escapeHtml(truncateText(ev.time_label, 22))}</span>
         </div>
-        <p class="poster-summary">${escapeHtml(truncateText(ev.plan_tip, 92))}</p>
+        <p class="poster-summary">${escapeHtml(truncateText(ev.plan_tip, 84))}</p>
       </div>
 
       <div class="poster-footer">
@@ -294,13 +311,13 @@ function renderPosterCard(ev) {
 function renderBoard(filtered) {
   const board = document.getElementById("boardView");
   if (!filtered.length) {
-    board.innerHTML = `<div class="empty-state">No events match these filters yet. Try clicking <strong>Everything</strong> or <strong>All Oxford</strong>.</div>`;
+    board.innerHTML = `<div class="empty-state">No events match your current filters. Try clicking <strong>Everything</strong> or <strong>Any time</strong>.</div>`;
     return;
   }
 
   const today = todayUtcMidnight();
   const sections = [
-    { title: "Coming Up Next (Within 21 Days)", items: [] },
+    { title: "Coming Up Soon (Next 21 Days)", items: [] },
     { title: "Next 1–2 Months", items: [] },
     { title: "2027 Horizon & Annual Milestones", items: [] },
   ];
@@ -321,7 +338,7 @@ function renderBoard(filtered) {
           <h2>${escapeHtml(s.title)} <span class="count-pill">${s.items.length}</span></h2>
         </div>
         <div class="poster-grid">
-          ${s.items.map(renderPosterCard).join("")}
+          ${s.items.map((ev, i) => renderPosterCard(ev, i)).join("")}
         </div>
       </section>
     `
@@ -353,8 +370,8 @@ function renderCalendar(filtered) {
     const iso = `${state.calYear}-${String(state.calMonth + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
     const list = byDay.get(iso) || [];
     const chips = list.slice(0, 3).map((ev) => {
-      const cls = ev.kind === "milestone" ? "chip-milestone" : `chip-${ev.category}`;
-      return `<div class="cal-chip ${cls}" title="${escapeHtml(ev.title)}">${escapeHtml(ev.title)}</div>`;
+      const cls = ev.kind === "milestone" ? "milestone" : ev.category;
+      return `<div class="cal-chip chip-${escapeHtml(cls)}" title="${escapeHtml(ev.title)}">${escapeHtml(ev.title)}</div>`;
     }).join("");
     const more = list.length > 3 ? `<div class="cal-chip">+${list.length - 3} more</div>` : "";
     cells.push(`
@@ -369,25 +386,29 @@ function renderCalendar(filtered) {
   if (state.selectedDay) {
     const dayEvents = byDay.get(state.selectedDay) || [];
     detailEl.innerHTML = dayEvents.length
-      ? `<h3>${escapeHtml(formatDateRange(state.selectedDay, state.selectedDay))}</h3><div class="poster-grid">${dayEvents.map(renderPosterCard).join("")}</div>`
+      ? `<h3>${escapeHtml(formatDateRange(state.selectedDay, state.selectedDay))}</h3><div class="poster-grid">${dayEvents.map((ev, i) => renderPosterCard(ev, i)).join("")}</div>`
       : `<div class="empty-state">No matching events on ${escapeHtml(formatDateRange(state.selectedDay, state.selectedDay))}.</div>`;
   } else {
-    detailEl.innerHTML = `<div class="empty-state">Select any day on the calendar above to preview its visual cards.</div>`;
+    detailEl.innerHTML = `<div class="empty-state">Select any day on the calendar above to preview its photo cards.</div>`;
   }
 }
 
 function renderHubs() {
   const grid = document.getElementById("hubsGrid");
   grid.innerHTML = state.hubs.map((hub) => {
-    const cls = hub.category === "tech" ? "chip-tech" : hub.category === "craft" ? "chip-craft" : "chip-art";
+    const img = hub.image || "assets/img/hero-oxford.jpg";
+    const cls = CATEGORY_LABELS[hub.category] ? hub.category : "art";
     return `
       <article class="hub-card">
-        <div>
-          <span class="cal-chip ${cls}">${escapeHtml(hub.cost_label)}</span>
+        <img src="${escapeHtml(img)}" alt="${escapeHtml(hub.name)}" loading="lazy" />
+        <div class="hub-body">
+          <span class="cal-chip chip-${escapeHtml(cls)}">${escapeHtml(hub.cost_label)}</span>
           <h3>${escapeHtml(hub.name)}</h3>
           <p>${escapeHtml(hub.why)}</p>
         </div>
-        <a class="mini-btn" href="${escapeHtml(hub.url)}" target="_blank" rel="noopener">Open Official Hub ↗</a>
+        <div class="hub-foot">
+          <a class="mini-btn" style="display:block;" href="${escapeHtml(hub.url)}" target="_blank" rel="noopener">Open Official Hub ↗</a>
+        </div>
       </article>
     `;
   }).join("");
@@ -400,13 +421,21 @@ function renderHealth() {
     pill.textContent = `Live · Updated ${dt.toLocaleDateString("en-GB", { day: "numeric", month: "short" })} ${dt.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`;
   }
   const grid = document.getElementById("healthGrid");
-  if (!state.health?.sources) return;
-  grid.innerHTML = state.health.sources.map((s) => `
-    <div class="health-item">
-      <strong>${escapeHtml(s.name)}</strong><br />
-      <code>${escapeHtml(s.status)}</code> · Live items: <strong>${s.fetched_count}</strong>
-    </div>
-  `).join("");
+  if (state.health?.sources) {
+    grid.innerHTML = state.health.sources.map((s) => `
+      <div class="health-item">
+        <strong>${escapeHtml(s.name)}</strong><br />
+        <code>${escapeHtml(s.status)}</code> · Live items: <strong>${s.fetched_count}</strong>
+      </div>
+    `).join("");
+  }
+
+  const creditsEl = document.getElementById("creditsList");
+  if (state.credits.length) {
+    creditsEl.innerHTML = `<strong>Image Credits:</strong> ` + state.credits
+      .map((c) => `<a href="${escapeHtml(c.source_page || "#")}" target="_blank" rel="noopener">${escapeHtml(c.title)}</a>`)
+      .join(" · ");
+  }
 }
 
 function openEventModal(eventId) {
@@ -414,10 +443,12 @@ function openEventModal(eventId) {
   if (!ev) return;
   const meta = categoryMeta(ev);
   const isSaved = state.savedIds.has(ev.id);
+  const img = ev.image || "assets/img/hero-oxford.jpg";
   const modal = document.getElementById("eventModal");
   document.getElementById("modalBody").innerHTML = `
+    <img class="modal-hero" src="${escapeHtml(img)}" alt="${escapeHtml(ev.title)}" style="margin:-20px -22px 16px;width:calc(100% + 44px);" />
     <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close">✕</button>
-    <span class="cal-chip chip-${meta.cls}">${escapeHtml(meta.label)}</span>
+    <span class="cal-chip chip-${escapeHtml(meta.cls)}">${escapeHtml(meta.label)}</span>
     <h2 style="margin-top:8px;">${escapeHtml(ev.title)}</h2>
     <p style="color:var(--ink-soft);margin:8px 0 14px;">
       📅 <strong>${escapeHtml(formatDateRange(ev.start_date, ev.end_date))}</strong> · ⏰ ${escapeHtml(ev.time_label)}<br />
@@ -452,9 +483,9 @@ function renderAll() {
 }
 
 function wireInteractions() {
-  document.querySelectorAll(".cat-tile").forEach((btn) => {
+  document.querySelectorAll(".pcat").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll(".cat-tile").forEach((b) => b.classList.remove("active"));
+      document.querySelectorAll(".pcat").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       state.cat = btn.dataset.cat;
       renderAll();
@@ -468,6 +499,21 @@ function wireInteractions() {
       state.area = btn.dataset.area;
       renderAll();
     });
+  });
+
+  document.querySelectorAll(".slot-pill[data-slot]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".slot-pill[data-slot]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.slot = btn.dataset.slot;
+      renderAll();
+    });
+  });
+
+  document.getElementById("freeToggleBtn").addEventListener("click", (e) => {
+    state.freeOnly = !state.freeOnly;
+    e.currentTarget.classList.toggle("active", state.freeOnly);
+    renderAll();
   });
 
   document.querySelectorAll(".view-tab").forEach((btn) => {
@@ -561,15 +607,17 @@ function wireInteractions() {
 async function init() {
   wireInteractions();
   try {
-    const [eventsRes, healthRes] = await Promise.all([
+    const [eventsRes, healthRes, creditsRes] = await Promise.all([
       fetch("data/events.json", { cache: "no-store" }),
       fetch("data/feed-health.json", { cache: "no-store" }).catch(() => null),
+      fetch("assets/image-credits.json", { cache: "no-store" }).catch(() => null),
     ]);
     const payload = await eventsRes.json();
     state.events = payload.events || [];
     state.hubs = payload.hub_watchlist || [];
     state.generatedAt = payload.generated_at || null;
     if (healthRes && healthRes.ok) state.health = await healthRes.json();
+    if (creditsRes && creditsRes.ok) state.credits = await creditsRes.json();
 
     if (state.events.length) {
       const firstDate = parseIsoDate(state.events[0].start_date);

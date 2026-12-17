@@ -3,24 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Oxford Radar — Visual Headington Social &amp; Event Almanac</title>
+  <title>Oxford Radar — Editorial Headington Guide &amp; Event Almanac</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Architectural Oxford Masthead -->
+  <!-- Real-Photo Oxford Masthead -->
   <header class="masthead">
-    <div class="masthead-skyline" aria-hidden="true">
-      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
-        <path d="M0,120 L0,96 L48,96 L48,74 L74,74 L74,96 L112,96 L112,68 L128,44 L144,68 L144,96 L210,96 L210,72 L255,72 L255,96 L310,96 L310,62 L322,22 L334,62 L334,96 L410,96 L410,76 L470,76 L470,58 C470,32 520,24 548,24 C576,24 626,32 626,58 L626,76 L685,76 L685,96 L745,96 L745,64 L760,34 L775,64 L775,96 L840,96 L840,70 L905,70 L905,96 L965,96 L965,52 L982,16 L999,52 L999,96 L1068,96 L1068,78 L1135,78 L1135,96 L1200,96 L1200,120 Z" fill="currentColor" opacity="0.16"/>
-        <circle cx="548" cy="18" r="3" fill="currentColor" opacity="0.35"/>
-      </svg>
-    </div>
+    <div class="masthead-photo" aria-hidden="true"></div>
+    <div class="masthead-scrim" aria-hidden="true"></div>
 
     <div class="container masthead-inner">
-      <div class="masthead-title-block">
+      <div class="masthead-copy">
         <div class="eyebrow-row">
           <span class="ox-stamp">OX3 · HEADINGTON EDITION</span>
           <span class="live-chip" id="refreshPill">
@@ -29,28 +25,34 @@
           </span>
         </div>
         <h1>Oxford <em>Radar</em></h1>
-        <p class="masthead-lead">A visual almanac of <strong>AI &amp; robotics talks</strong>, <strong>pottery &amp; library craft socials</strong>, <strong>free galleries</strong>, and <strong>2027 milestones</strong> — mapped from Headington.</p>
+        <p class="masthead-lead">
+          Your visual guide to <strong>AI &amp; robotics talks</strong>, <strong>open art galleries</strong>,
+          <strong>pottery &amp; library craft clubs</strong>, <strong>walks &amp; yoga</strong>, and <strong>social Oxford</strong> — mapped from Headington.
+        </p>
+        <div class="masthead-actions">
+          <a class="btn btn-glass" href="data/oxford-radar.ics" download="oxford-radar.ics">
+            📅 Subscribe Calendar (.ics)
+          </a>
+          <button class="btn btn-amber" id="exportSavedBtn" type="button">
+            ★ Export My Plan (<span id="savedCountTop">0</span>)
+          </button>
+        </div>
       </div>
 
-      <div class="masthead-actions">
-        <a class="btn btn-glass" href="data/oxford-radar.ics" download="oxford-radar.ics">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-          Full Calendar (.ics)
-        </a>
-        <button class="btn btn-amber" id="exportSavedBtn" type="button">
-          ★ My Plan (<span id="savedCountTop">0</span>)
-        </button>
-      </div>
+      <figure class="masthead-postcard">
+        <img src="assets/img/hero-oxford.jpg" alt="Radcliffe Camera in central Oxford" />
+        <figcaption>Radcliffe Camera · 15 min from Headington via 400/U1</figcaption>
+      </figure>
     </div>
   </header>
 
   <main class="container main-wrap">
-    <!-- 2027 Year-at-a-Glance Visual Ribbon -->
+    <!-- 2027 Year-at-a-Glance Ribbon + Milestones -->
     <section class="panel year-panel" aria-labelledby="yearRibbonTitle">
       <div class="panel-head">
         <div>
-          <h2 id="yearRibbonTitle">2027 at a Glance — Plan Months Ahead</h2>
-          <p class="panel-sub">Click any month to filter, or jump straight to key annual Oxford dates so September never sneaks up again.</p>
+          <h2 id="yearRibbonTitle">2027 at a Glance — Never Miss September Again</h2>
+          <p class="panel-sub">Click any month on the ribbon to focus your feed, or save key 2027 milestones to your calendar.</p>
         </div>
         <button class="link-reset hidden" id="clearMonthBtn" type="button">Show all months ×</button>
       </div>
@@ -58,122 +60,136 @@
       <div class="milestones-strip" id="milestonesGrid"></div>
     </section>
 
-    <!-- Visual Category Showcase Cards -->
-    <section class="category-showcase" aria-label="Visual categories">
-      <button class="cat-tile active" data-cat="all" type="button">
-        <div class="cat-icon cat-icon-all" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="12"/><path d="M18 6v24M6 18h24"/><circle cx="18" cy="18" r="4" fill="currentColor"/></svg>
-        </div>
-        <div class="cat-meta">
-          <span class="cat-name">Everything</span>
-          <span class="cat-count" id="countAll">—</span>
-        </div>
-      </button>
-
-      <button class="cat-tile cat-tile-tech" data-cat="tech" type="button">
-        <div class="cat-icon" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><rect x="10" y="10" width="16" height="16" rx="4"/><circle cx="15" cy="17" r="1.5" fill="currentColor"/><circle cx="21" cy="17" r="1.5" fill="currentColor"/><path d="M15 22h6M18 10V5M13 10V7M23 10V7M10 18H6M30 18h-4"/></svg>
-        </div>
-        <div class="cat-meta">
-          <span class="cat-name">AI, Robotics &amp; Eng</span>
-          <span class="cat-count" id="countTech">—</span>
+    <!-- Real-Photo Category Showcase -->
+    <section class="photo-categories" aria-label="Explore by visual category">
+      <button class="pcat active" data-cat="all" type="button">
+        <img src="assets/img/hero-oxford.jpg" alt="Radcliffe Camera, Oxford" loading="lazy" />
+        <div class="pcat-overlay"></div>
+        <div class="pcat-text">
+          <span class="pcat-title">Everything</span>
+          <span class="pcat-count" id="countAll">—</span>
         </div>
       </button>
 
-      <button class="cat-tile cat-tile-craft" data-cat="craft" type="button">
-        <div class="cat-icon" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 8h10l-1.5 5c3 2.5 4.5 6 3.5 10.5-.7 3-3 4.5-7 4.5s-6.3-1.5-7-4.5c-1-4.5.5-8 3.5-10.5L13 8Z"/><path d="M11 29h14"/></svg>
-        </div>
-        <div class="cat-meta">
-          <span class="cat-name">Pottery, Craft &amp; Libraries</span>
-          <span class="cat-count" id="countCraft">—</span>
-        </div>
-      </button>
-
-      <button class="cat-tile cat-tile-art" data-cat="art" type="button">
-        <div class="cat-icon" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6C11 6 6 11.2 6 17.8 6 23.5 10.3 27 14.2 27c1.8 0 2.6-1 2.6-2.2 0-1.2-.8-2-.8-3.1 0-1.5 1.2-2.7 3-2.7h3.2c4.3 0 7.8-3.1 7.8-7.2C30 8.5 24.7 6 18 6Z"/><circle cx="12.5" cy="14.5" r="1.5" fill="currentColor"/><circle cx="17.5" cy="11.5" r="1.5" fill="currentColor"/><circle cx="23" cy="13.5" r="1.5" fill="currentColor"/></svg>
-        </div>
-        <div class="cat-meta">
-          <span class="cat-name">Art Shows &amp; Museums</span>
-          <span class="cat-count" id="countArt">—</span>
+      <button class="pcat" data-cat="tech" type="button">
+        <img src="assets/img/cat-tech.jpg" alt="Robotics and engineering lab" loading="lazy" />
+        <div class="pcat-overlay"></div>
+        <div class="pcat-text">
+          <span class="pcat-title">AI, Robotics &amp; Eng</span>
+          <span class="pcat-count" id="countTech">—</span>
         </div>
       </button>
 
-      <button class="cat-tile cat-tile-free" data-cat="free" type="button">
-        <div class="cat-icon" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 18l11-11h9v9L16 27 7 18Z"/><circle cx="22.5" cy="11.5" r="1.8" fill="currentColor"/></svg>
-        </div>
-        <div class="cat-meta">
-          <span class="cat-name">Free &amp; Drop-In</span>
-          <span class="cat-count" id="countFree">—</span>
+      <button class="pcat" data-cat="art" type="button">
+        <img src="assets/img/cat-art.jpg" alt="Ashmolean Museum open gallery" loading="lazy" />
+        <div class="pcat-overlay"></div>
+        <div class="pcat-text">
+          <span class="pcat-title">Open Galleries &amp; Art</span>
+          <span class="pcat-count" id="countArt">—</span>
         </div>
       </button>
 
-      <button class="cat-tile cat-tile-saved" data-cat="saved" type="button">
-        <div class="cat-icon" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6l3.6 7.4 8.2 1.2-5.9 5.7 1.4 8.1L18 24.5l-7.3 3.9 1.4-8.1-5.9-5.7 8.2-1.2L18 6Z"/></svg>
+      <button class="pcat" data-cat="craft" type="button">
+        <img src="assets/img/cat-craft.jpg" alt="Pottery wheel and ceramics" loading="lazy" />
+        <div class="pcat-overlay"></div>
+        <div class="pcat-text">
+          <span class="pcat-title">Pottery, Craft &amp; Libraries</span>
+          <span class="pcat-count" id="countCraft">—</span>
         </div>
-        <div class="cat-meta">
-          <span class="cat-name">My Planned List</span>
-          <span class="cat-count" id="countSaved">0</span>
+      </button>
+
+      <button class="pcat" data-cat="walks" type="button">
+        <img src="assets/img/cat-walks.jpg" alt="Shotover Country Park woodland path" loading="lazy" />
+        <div class="pcat-overlay"></div>
+        <div class="pcat-text">
+          <span class="pcat-title">Walks &amp; Hikes</span>
+          <span class="pcat-count" id="countWalks">—</span>
+        </div>
+      </button>
+
+      <button class="pcat" data-cat="fitness" type="button">
+        <img src="assets/img/cat-fitness.jpg" alt="Parkrun community run" loading="lazy" />
+        <div class="pcat-overlay"></div>
+        <div class="pcat-text">
+          <span class="pcat-title">Yoga, Running &amp; Gym</span>
+          <span class="pcat-count" id="countFitness">—</span>
+        </div>
+      </button>
+
+      <button class="pcat" data-cat="social" type="button">
+        <img src="assets/img/cat-social.jpg" alt="Ultimate Picture Palace East Oxford" loading="lazy" />
+        <div class="pcat-overlay"></div>
+        <div class="pcat-text">
+          <span class="pcat-title">Cinema, Books &amp; Social</span>
+          <span class="pcat-count" id="countSocial">—</span>
+        </div>
+      </button>
+
+      <button class="pcat" data-cat="saved" type="button">
+        <img src="assets/img/cat-library.jpg" alt="Bodleian Library courtyard" loading="lazy" />
+        <div class="pcat-overlay"></div>
+        <div class="pcat-text">
+          <span class="pcat-title">★ My Planned List</span>
+          <span class="pcat-count" id="countSaved">0 saved</span>
         </div>
       </button>
     </section>
 
-    <!-- Visual Oxford Neighbourhood Map + Controls -->
+    <!-- Proximity from Headington + Time-of-Week Controls -->
     <section class="panel map-controls-panel">
       <div class="oxford-map-strip" aria-label="Oxford neighbourhood travel filter from Headington">
         <div class="map-header">
-          <span class="map-title">🗺️ Proximity from Headington (OX3)</span>
-          <span class="map-hint">Click a zone to filter by travel distance</span>
+          <span class="map-title">🗺️ Distance from Headington (OX3)</span>
+          <span class="map-hint">Filter by neighbourhood or time slot</span>
         </div>
         <div class="map-nodes">
           <button class="zone-node active" data-area="all" type="button">
-            <strong>All Oxford</strong>
-            <span>Every zone</span>
+            <strong>All Oxford</strong><span>Every zone</span>
           </button>
           <span class="map-route" aria-hidden="true"></span>
-          <button class="zone-node zone-home" data-area="headington" type="button">
-            <strong>📍 Headington (Home)</strong>
-            <span>5–10 min walk · Brookes &amp; Library</span>
+          <button class="zone-node" data-area="headington" type="button">
+            <strong>📍 Headington (Home)</strong><span>Walk · Shotover, Brookes &amp; Library</span>
           </button>
           <span class="map-route" aria-hidden="true"></span>
           <button class="zone-node" data-area="east" type="button">
-            <strong>🚲 East Oxford / OX4</strong>
-            <span>10 min cycle · Magdalen Rd &amp; Leys</span>
+            <strong>🚲 East Oxford / OX4</strong><span>10 min cycle · Magdalen Rd &amp; UPP</span>
           </button>
           <span class="map-route" aria-hidden="true"></span>
           <button class="zone-node" data-area="central" type="button">
-            <strong>🚌 Central &amp; Science Area</strong>
-            <span>15 min 400/U1 bus · Labs &amp; Galleries</span>
+            <strong>🚌 Central &amp; Parks</strong><span>15 min 400/U1 · Galleries &amp; Labs</span>
           </button>
           <span class="map-route" aria-hidden="true"></span>
           <button class="zone-node" data-area="west" type="button">
-            <strong>🚌 West / Botley</strong>
-            <span>25 min 400 bus · Botley Craft Club</span>
+            <strong>🚌 West / Botley</strong><span>25 min 400 · Botley Craft Club</span>
           </button>
         </div>
       </div>
 
       <div class="toolbar-row">
+        <div class="slot-pills" role="group" aria-label="When are you free">
+          <button class="slot-pill active" data-slot="all" type="button">Any time</button>
+          <button class="slot-pill" data-slot="evening" type="button">Weekday Evenings</button>
+          <button class="slot-pill" data-slot="weekend" type="button">Weekends</button>
+          <button class="slot-pill" data-slot="afternoon" type="button">Afternoons</button>
+          <button class="slot-pill" id="freeToggleBtn" type="button">Free Only</button>
+        </div>
+
         <div class="search-wrap">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
-          <input id="searchInput" type="search" placeholder="Filter by keyword: pottery, robotics, Martin, Brookes, painting…" aria-label="Search events" />
+          <input id="searchInput" type="search" placeholder="Search yoga, gallery, pottery, hike, robotics…" aria-label="Search events" />
         </div>
 
         <div class="view-tabs" role="group" aria-label="Display mode">
           <button class="view-tab active" data-view="board" type="button">Visual Board</button>
           <button class="view-tab" data-view="calendar" type="button">Month Calendar</button>
-          <button class="view-tab" data-view="hubs" type="button">Oxford Map &amp; Hubs</button>
+          <button class="view-tab" data-view="hubs" type="button">Oxford Hubs</button>
         </div>
       </div>
     </section>
 
-    <!-- Visual Board View -->
+    <!-- Main Visual Views -->
     <section id="boardView" class="view-panel" aria-live="polite"></section>
 
-    <!-- Visual Month Calendar View -->
     <section id="calendarView" class="view-panel hidden" aria-live="polite">
       <div class="panel">
         <div class="cal-header">
@@ -189,26 +205,25 @@
       </div>
     </section>
 
-    <!-- Oxford Hubs Directory -->
     <section id="hubsView" class="view-panel hidden" aria-live="polite">
       <div class="hubs-header">
-        <h2>Your Oxford Local Network (16 Curated Hubs)</h2>
-        <p>Direct portals for workshops, maker spaces, galleries, and university lecture series around Headington and Central Oxford.</p>
+        <h2>Your Oxford Hubs &amp; Open Galleries Directory</h2>
+        <p>Every open gallery, walking club, running group, pottery studio, and tech seminar series across Oxford.</p>
       </div>
       <div class="hubs-grid" id="hubsGrid"></div>
     </section>
 
-    <!-- Feed Health Footer -->
+    <!-- Feed Health & Photo Attribution Footer -->
     <details class="health-drawer">
-      <summary>Live Feed Health &amp; Daily Refresh Log</summary>
+      <summary>Daily Auto-Refresh Health &amp; Wikimedia Photo Credits</summary>
       <div class="health-body">
-        <p>Auto-updated every morning at <strong>06:30 UTC</strong> by GitHub Actions (<a href="https://github.com/dhanya-stack/oxford-radar" target="_blank" rel="noopener">dhanya-stack/oxford-radar</a>). Live listings merge seamlessly with recurring library clubs and 2027 milestones.</p>
+        <p>Refreshed daily at <strong>06:30 UTC</strong> by GitHub Actions (<a href="https://github.com/dhanya-stack/oxford-radar" target="_blank" rel="noopener">dhanya-stack/oxford-radar</a>). Oxford landmark and activity photography sourced from Wikimedia Commons &amp; Wikipedia under Creative Commons / public domain licenses.</p>
         <div class="health-grid" id="healthGrid"></div>
+        <div class="credits-list" id="creditsList"></div>
       </div>
     </details>
   </main>
 
-  <!-- Clean Event Detail Modal -->
   <dialog class="event-modal" id="eventModal">
     <div class="modal-inner" id="modalBody"></div>
   </dialog>

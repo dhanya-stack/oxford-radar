@@ -185,6 +185,50 @@ ART_KEYWORDS = (
     "visual",
 )
 
+WALKS_KEYWORDS = (
+    "walk",
+    "hike",
+    "hiking",
+    "rambler",
+    "trail",
+    "shotover",
+    "port meadow",
+    "cotswold",
+    "countryside",
+    "nature",
+)
+
+FITNESS_KEYWORDS = (
+    "yoga",
+    "pilates",
+    "parkrun",
+    "running",
+    "runner",
+    "gym",
+    "fitness",
+    "workout",
+    "bouldering",
+    "climbing",
+    "cycling",
+)
+
+SOCIAL_KEYWORDS = (
+    "book club",
+    "reading",
+    "board game",
+    "thirsty meeples",
+    "language café",
+    "language cafe",
+    "cinema",
+    "film",
+    "cooking",
+    "supper",
+    "music",
+    "quiz",
+    "comedy",
+    "social",
+)
+
 EXCLUDE_KEYWORDS = (
     "toddler",
     "rhymetime",
@@ -260,15 +304,63 @@ def stable_id(title: str, start_date: str, source_name: str) -> str:
 
 
 def classify_category(text: str, default_category: str) -> str:
-    """Classify an event into tech, craft, or art based on its text."""
+    """Classify an event into tech, craft, art, walks, fitness, or social."""
     lowered = f" {text.lower()} "
     if any(k in lowered for k in CRAFT_KEYWORDS):
         return "craft"
+    if any(k in lowered for k in FITNESS_KEYWORDS):
+        return "fitness"
+    if any(k in lowered for k in WALKS_KEYWORDS):
+        return "walks"
     if any(re.search(rf"\b{re.escape(k)}\b", lowered) for k in TECH_KEYWORDS):
         return "tech"
     if any(k in lowered for k in ART_KEYWORDS):
         return "art"
+    if any(k in lowered for k in SOCIAL_KEYWORDS):
+        return "social"
     return default_category
+
+
+def infer_time_slot(start_date_str: str, time_label: str) -> str:
+    """Infer 'weekend', 'evening', or 'afternoon' for quick schedule filtering."""
+    try:
+        dt = date.fromisoformat(start_date_str)
+        if dt.weekday() >= 5:
+            return "weekend"
+    except ValueError:
+        pass
+    tl = time_label.lower()
+    if any(tok in tl for tok in ("17:", "18:", "19:", "20:", "21:", "5:00pm", "5:30pm", "6:00pm", "7:00pm", "evening")):
+        return "evening"
+    return "afternoon"
+
+
+def infer_image_for_event(ev: dict[str, Any]) -> str:
+    """Choose a verified local Oxford/activity photo matching the event."""
+    if ev.get("image"):
+        return str(ev["image"])
+    blob = f"{ev.get('title', '')} {ev.get('venue', '')} {ev.get('source_name', '')}".lower()
+    cat = ev.get("category", "art")
+    if "library" in blob or "bodleian" in blob:
+        return "assets/img/cat-library.jpg"
+    if "pitt rivers" in blob or "fire station" in blob or "ovada" in blob:
+        return "assets/img/cat-gallery.jpg"
+    if "engineering" in blob or "brookes" in blob:
+        return "assets/img/cat-engineering.jpg"
+    if "port meadow" in blob:
+        return "assets/img/cat-meadow.jpg"
+    if "yoga" in blob or "boulder" in blob or "climb" in blob:
+        return "assets/img/cat-yoga.jpg"
+    if ev.get("kind") == "milestone":
+        return "assets/img/cat-milestone.jpg"
+    return {
+        "tech": "assets/img/cat-tech.jpg",
+        "craft": "assets/img/cat-craft.jpg",
+        "art": "assets/img/cat-art.jpg",
+        "walks": "assets/img/cat-walks.jpg",
+        "fitness": "assets/img/cat-fitness.jpg",
+        "social": "assets/img/cat-social.jpg",
+    }.get(cat, "assets/img/hero-oxford.jpg")
 
 
 def should_exclude(text: str) -> bool:
@@ -783,6 +875,7 @@ def expand_recurring_series(
                     "start_date": d_str,
                     "end_date": d_str,
                     "time_label": item["time_label"],
+                    "time_slot": item.get("time_slot") or infer_time_slot(d_str, item["time_label"]),
                     "venue": item["venue"],
                     "area": item["area"],
                     "travel_from_headington": item["travel_from_headington"],
@@ -792,6 +885,7 @@ def expand_recurring_series(
                     "source_name": item["source_name"],
                     "source_url": item["source_url"],
                     "kind": "recurring",
+                    "image": item.get("image") or infer_image_for_event(item),
                 }
             )
             current += timedelta(days=step_days)
@@ -959,6 +1053,10 @@ def run_pipeline(offline: bool = False, reference_date: date | None = None) -> d
     for ev in merged:
         key = f"{normalize_title_key(ev['title'])}|{ev['start_date']}"
         ev["first_seen_at"] = previous_seen.get(key, now_iso)
+        if not ev.get("time_slot"):
+            ev["time_slot"] = infer_time_slot(ev["start_date"], ev.get("time_label", ""))
+        if not ev.get("image"):
+            ev["image"] = infer_image_for_event(ev)
 
     payload = {
         "generated_at": now_iso,
