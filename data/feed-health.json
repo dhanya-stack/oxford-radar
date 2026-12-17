@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:01:36Z",
+  "generated_at": "2026-12-17T17:10:26Z",
   "offline": false,
   "sources": [
     {
@@ -35,19 +35,11 @@
       "error": "HTTP Error 405: Not Allowed"
     },
     {
-      "id": "oxford-brookes",
-      "name": "Oxford Brookes Events (Headington)",
-      "url": "https://www.brookes.ac.uk/news-and-events/events",
-      "status": "unavailable",
-      "fetched_count": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "id": "oxford-martin",
       "name": "Oxford Martin School",
       "url": "https://www.oxfordmartin.ox.ac.uk/events/",
-      "status": "ok_no_jsonld",
-      "fetched_count": 0
+      "status": "ok",
+      "fetched_count": 3
     },
     {
       "id": "modern-art-oxford",
@@ -60,8 +52,8 @@
       "id": "old-fire-station",
       "name": "Arts at the Old Fire Station",
       "url": "https://oldfirestation.org.uk/whats-on/",
-      "status": "ok_no_jsonld",
-      "fetched_count": 0
+      "status": "ok",
+      "fetched_count": 11
     },
     {
       "id": "ovada",
