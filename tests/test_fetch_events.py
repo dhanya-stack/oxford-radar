@@ -118,6 +118,40 @@ class TestFetchEvents(unittest.TestCase):
                 loaded = json.loads((tmp_dir / "events.json").read_text(encoding="utf-8"))
                 self.assertEqual(len(loaded["events"]), payload["stats"]["total_events"])
 
+    def test_parse_oxmartin_and_old_fire_station_html(self):
+        oxmartin_html = """
+        <div class="row event-row">
+          <div class="col col2of3">
+            <h4><a href="https://www.oxfordmartin.ox.ac.uk/events/ai-safety">AI Governance Panel</a></h4>
+            <div class="details"><p><strong><a href="https://www.oxfordmartin.ox.ac.uk/events/ai-safety">
+              <svg></svg> 10th February 2027: 5:00pm
+            </a></strong></p></div>
+          </div>
+        </div>
+        """
+        ox_spec = fetch_events.SourceSpec("oxm", "Oxford Martin School", "https://www.oxfordmartin.ox.ac.uk/events/", "tech", "central", "oxmartin")
+        ox_events = fetch_events.parse_oxmartin_events(oxmartin_html, ox_spec, today=date(2027, 1, 1))
+        self.assertEqual(len(ox_events), 1)
+        self.assertEqual(ox_events[0]["start_date"], "2027-02-10")
+        self.assertEqual(ox_events[0]["category"], "tech")
+        self.assertEqual(ox_events[0]["cost_tier"], "free")
+
+        ofs_html = """
+        <article class="index-item show">
+          <div class="index-info">
+            <h3>Community Printmaking Exhibition</h3>
+            <p class="date-location"><time datetime="">Thursday 14 &amp; Friday 15 January 2027</time>
+            <span class="term">Exhibition</span></p>
+          </div>
+          <a href="https://oldfirestation.org.uk/whats-on/printmaking/" class="hot-spot"></a>
+        </article>
+        """
+        ofs_spec = fetch_events.SourceSpec("ofs", "Arts at the Old Fire Station", "https://oldfirestation.org.uk/whats-on/", "art", "central", "ofs")
+        ofs_events = fetch_events.parse_old_fire_station_events(ofs_html, ofs_spec, today=date(2027, 1, 1))
+        self.assertEqual(len(ofs_events), 1)
+        self.assertEqual(ofs_events[0]["start_date"], "2027-01-14")
+        self.assertEqual(ofs_events[0]["cost_tier"], "free")
+
 
 if __name__ == "__main__":
     unittest.main()

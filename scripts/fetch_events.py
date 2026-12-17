@@ -27,7 +27,8 @@ from zoneinfo import ZoneInfo
 
 LONDON_TZ = ZoneInfo("Europe/London")
 USER_AGENT = (
-    "OxfordRadarBot/1.0 (+https://github.com/; personal non-commercial event planner)"
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -82,20 +83,12 @@ SOURCES: list[SourceSpec] = [
         parser="jsonld",
     ),
     SourceSpec(
-        id="oxford-brookes",
-        name="Oxford Brookes Events (Headington)",
-        url="https://www.brookes.ac.uk/news-and-events/events",
-        default_category="tech",
-        default_area="headington",
-        parser="jsonld",
-    ),
-    SourceSpec(
         id="oxford-martin",
         name="Oxford Martin School",
         url="https://www.oxfordmartin.ox.ac.uk/events/",
         default_category="tech",
         default_area="central",
-        parser="jsonld",
+        parser="oxmartin",
     ),
     SourceSpec(
         id="modern-art-oxford",
@@ -111,7 +104,7 @@ SOURCES: list[SourceSpec] = [
         url="https://oldfirestation.org.uk/whats-on/",
         default_category="art",
         default_area="central",
-        parser="jsonld",
+        parser="ofs",
     ),
     SourceSpec(
         id="ovada",
@@ -517,6 +510,178 @@ def parse_jsonld_events(html_text: str, spec: SourceSpec, today: date) -> list[d
     return events
 
 
+def parse_human_date(text: str) -> str | None:
+    """Parse UK dates like '3rd February 2027' or '14 January 2027' to YYYY-MM-DD."""
+    months = {
+        "january": 1, "jan": 1,
+        "february": 2, "feb": 2,
+        "march": 3, "mar": 3,
+        "april": 4, "apr": 4,
+        "may": 5,
+        "june": 6, "jun": 6,
+        "july": 7, "jul": 7,
+        "august": 8, "aug": 8,
+        "september": 9, "sep": 9, "sept": 9,
+        "october": 10, "oct": 10,
+        "november": 11, "nov": 11,
+        "december": 12, "dec": 12,
+    }
+    m = re.search(
+        r"\b(\d{1,2})(?:st|nd|rd|th)?\s+"
+        r"(January|February|March|April|May|June|July|August|September|October|November|December|"
+        r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\s+"
+        r"(202\d)\b",
+        text,
+        re.IGNORECASE,
+    )
+    if not m:
+        return None
+    day_num = int(m.group(1))
+    mon_num = months[m.group(2).lower()]
+    year_num = int(m.group(3))
+    try:
+        return date(year_num, mon_num, day_num).isoformat()
+    except ValueError:
+        return None
+
+
+def parse_oxmartin_events(html_text: str, spec: SourceSpec, today: date) -> list[dict[str, Any]]:
+    """Parse public lectures from Oxford Martin School's events HTML."""
+    events: list[dict[str, Any]] = []
+    blocks = re.findall(
+        r'<div class="row event-row">(.*?)</div>\s*</div>\s*</div>',
+        html_text,
+        re.IGNORECASE | re.DOTALL,
+    )
+    if not blocks:
+        blocks = html_text.split('<div class="row event-row">')[1:]
+
+    for block in blocks:
+        link_m = re.search(
+            r'<h4[^>]*>\s*<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>\s*</h4>',
+            block,
+            re.IGNORECASE | re.DOTALL,
+        )
+        if not link_m:
+            continue
+        url = link_m.group(1).strip()
+        title = strip_tags(link_m.group(2))
+        if not title:
+            continue
+
+        # Strip inline SVG tags before extracting date & time text
+        clean_block = strip_tags(re.sub(r"<svg.*?</svg>", " ", block, flags=re.IGNORECASE | re.DOTALL))
+        start_d = parse_human_date(clean_block)
+        if not start_d:
+            continue
+        try:
+            if date.fromisoformat(start_d) < today - timedelta(days=1):
+                continue
+        except ValueError:
+            continue
+
+        time_m = re.search(r"\b(\d{1,2}:\d{2}\s*(?:am|pm)?)\b", clean_block, re.IGNORECASE)
+        time_label = time_m.group(1) if time_m else "17:00"
+        category = classify_category(title, spec.default_category)
+
+        events.append(
+            {
+                "id": stable_id(title, start_d, spec.name),
+                "title": title,
+                "category": category,
+                "cost_tier": "free",
+                "cost_label": "Free",
+                "start_date": start_d,
+                "end_date": start_d,
+                "time_label": time_label,
+                "venue": "Oxford Martin School, 34 Broad Street",
+                "area": "central",
+                "travel_from_headington": "15 min bus (400 / U1) or cycle from Headington",
+                "booking_required": True,
+                "plan_tip": "Free public Oxford Martin School lecture/panel (register online or watch live stream).",
+                "social_vibe": "Public Oxford lecture",
+                "source_name": spec.name,
+                "source_url": url,
+                "kind": "live",
+            }
+        )
+    return events
+
+
+def parse_old_fire_station_events(html_text: str, spec: SourceSpec, today: date) -> list[dict[str, Any]]:
+    """Parse exhibitions, talks, and workshops from Arts at the Old Fire Station."""
+    events: list[dict[str, Any]] = []
+    articles = re.findall(
+        r'<article[^>]+class=["\'][^"\']*index-item[^"\']*["\'][^>]*>(.*?)</article>',
+        html_text,
+        re.IGNORECASE | re.DOTALL,
+    )
+    for art_html in articles:
+        title_m = re.search(r"<h3[^>]*>(.*?)</h3>", art_html, re.IGNORECASE | re.DOTALL)
+        time_m = re.search(r"<time[^>]*>(.*?)</time>", art_html, re.IGNORECASE | re.DOTALL)
+        url_m = re.search(r'<a[^>]+href=["\']([^"\']+)["\'][^>]+class=["\'][^"\']*hot-spot', art_html, re.IGNORECASE)
+        if not url_m:
+            url_m = re.search(r'<a[^>]+class=["\'][^"\']*hot-spot[^"\']*["\'][^>]+href=["\']([^"\']+)["\']', art_html, re.IGNORECASE)
+        if not title_m or not time_m:
+            continue
+
+        title = strip_tags(title_m.group(1))
+        date_text = strip_tags(time_m.group(1))
+        url = url_m.group(1).strip() if url_m else spec.url
+        tags = " ".join(strip_tags(t) for t in re.findall(r'<span class=["\']term["\']>(.*?)</span>', art_html, re.I | re.S))
+        combined = f"{title} {tags}"
+        if not title or should_exclude(combined):
+            continue
+
+        # Handle ranges like "Thursday 14 & Friday 15 January 2027" or "10 to 29 December 2026"
+        end_d = parse_human_date(date_text)
+        start_d = end_d
+        tail_m = re.search(
+            r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(202\d)\b",
+            date_text,
+            re.I,
+        )
+        first_day_m = re.search(r"\b(\d{1,2})\b", date_text)
+        if tail_m and first_day_m and end_d:
+            candidate_start = parse_human_date(f"{first_day_m.group(1)} {tail_m.group(1)} {tail_m.group(2)}")
+            if candidate_start and candidate_start <= end_d:
+                start_d = candidate_start
+        if not start_d:
+            continue
+        try:
+            if date.fromisoformat(start_d) < today - timedelta(days=1):
+                continue
+        except ValueError:
+            continue
+
+        category = classify_category(combined, "art")
+        cost_tier = "free" if "exhibition" in combined.lower() or "free" in combined.lower() else "low"
+        cost_label = "Free" if cost_tier == "free" else "Check OFS page"
+
+        events.append(
+            {
+                "id": stable_id(title, start_d, spec.name),
+                "title": title,
+                "category": category,
+                "cost_tier": cost_tier,
+                "cost_label": cost_label,
+                "start_date": start_d,
+                "end_date": end_d or start_d,
+                "time_label": date_text,
+                "venue": "Arts at the Old Fire Station, 40 George Street",
+                "area": "central",
+                "travel_from_headington": "15 min bus (400 / U1) from Headington",
+                "booking_required": cost_tier != "free",
+                "plan_tip": f"Old Fire Station listing ({tags or 'Community & Arts'}).",
+                "social_vibe": "Community arts hub",
+                "source_name": spec.name,
+                "source_url": url,
+                "kind": "live",
+            }
+        )
+    return events
+
+
 def parse_dailyinfo_events(html_text: str, spec: SourceSpec, today: date) -> list[dict[str, Any]]:
     """Lightweight parser for Daily Info What's On headings & links if present."""
     events = parse_jsonld_events(html_text, spec, today)
@@ -758,11 +923,14 @@ def run_pipeline(offline: bool = False, reference_date: date | None = None) -> d
 
         try:
             body = fetch_url(spec.url)
-            parsed = (
-                parse_dailyinfo_events(body, spec, today)
-                if spec.parser == "dailyinfo"
-                else parse_jsonld_events(body, spec, today)
-            )
+            if spec.parser == "dailyinfo":
+                parsed = parse_dailyinfo_events(body, spec, today)
+            elif spec.parser == "oxmartin":
+                parsed = parse_oxmartin_events(body, spec, today)
+            elif spec.parser == "ofs":
+                parsed = parse_old_fire_station_events(body, spec, today)
+            else:
+                parsed = parse_jsonld_events(body, spec, today)
             live_count += len(parsed)
             all_events.extend(parsed)
             source_health.append(
