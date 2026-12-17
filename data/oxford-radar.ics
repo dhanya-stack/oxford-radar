@@ -1,738 +1,468 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//Oxford Radar//Headington Event Planner//EN
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:Oxford Radar (AI, Robotics, Pottery & Art)
-X-WR-TIMEZONE:Europe/London
-BEGIN:VEVENT
-UID:ev-a053ee035282@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Startup Huddle Oxford Networking *The worlds largest
-LOCATION:Oxford Centre for Innovation\, 9 Alfred Street
-DESCRIPTION:Come and network with Startup founders and entrepreneurs at the worlds largest monthly networking event *51 months consecutively* | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/startup-huddle-oxford-networking-the-worlds-largest-tickets-2005071719488
-URL:https://www.eventbrite.co.uk/e/startup-huddle-oxford-networking-the-worlds-largest-tickets-2005071719488
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-e146ec05cd50@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261225
-SUMMARY:Christmas Gift Wrapping for Raise 26 at Westgate\, Oxford
-LOCATION:Westgate Oxford\, Queen Street
-DESCRIPTION:We are looking for volunteers! | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.co.uk/e/christmas-gift-wrapping-for-raise-26-at-westgate-oxford-tickets-1980454791594
-URL:https://www.eventbrite.co.uk/e/christmas-gift-wrapping-for-raise-26-at-westgate-oxford-tickets-1980454791594
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-lang-cafe-2027-01-05@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Headington Library — Language Café
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:series-ori-orientate-2027-01-06@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
-LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
-DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
-URL:https://ori.ox.ac.uk/oreintate-seminar/
-END:VEVENT
-BEGIN:VEVENT
-UID:series-blackbird-leys-craft-2027-01-07@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Blackbird Leys Library — Adult Craft Session
-LOCATION:Blackbird Leys Library
-DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-botley-adult-craft-2027-01-07@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Botley Library — Adult Craft Club
-LOCATION:Botley Library\, West Way Square
-DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-thursday-club-2027-01-07@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Headington Library — The Thursday Library Club
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-fae5583deeba@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Studying The Lectionary Gospel: Mark - (Extra Date)
-LOCATION:Church House Oxford\, Langford Locks
-DESCRIPTION:Explore some of the background and important themes of Mark's Gospel\, the gospel for Year B. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/studying-the-lectionary-gospel-mark-extra-date-tickets-2005093045274
-URL:https://www.eventbrite.co.uk/e/studying-the-lectionary-gospel-mark-extra-date-tickets-2005093045274
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-353cc9e6e5d6@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:The Neuroscience and Ethics of Punishing Criminals
-LOCATION:The Stephen A. Schwarzman Centre for the Humanities\, Woodstock Road
-DESCRIPTION:The Oxford Neuroethics Lecture 2027\, hosted by the Minds & Morality Network\, with the support of Uehiro Oxford Institute and NEUROSEC. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/the-neuroscience-and-ethics-of-punishing-criminals-tickets-2003304499686
-URL:https://www.eventbrite.co.uk/e/the-neuroscience-and-ethics-of-punishing-criminals-tickets-2003304499686
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-lang-cafe-2027-01-12@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Headington Library — Language Café
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:brookes-computing-leadership-2027-01-12@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:The Big Computing Leadership Conference 2027
-LOCATION:Oxford Brookes University\, Headington Campus
-DESCRIPTION:Right on your doorstep in Headington! Good early tech networking right as you arrive. | Cost: Check ticket page | From Headington: 5–10 min walk in Headington | Link: https://www.brookes.ac.uk/about-brookes/events
-URL:https://www.brookes.ac.uk/about-brookes/events
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-deaf3f0aa5c8@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Paediatric GP Update Symposium 2027
-LOCATION:John Radcliffe Hospital\, Headley Way
-DESCRIPTION:Join us at the John Radcliffe Hospital for an afternoon filled with insightful and interactive sessions plus networking opportunities. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.com/e/paediatric-gp-update-symposium-2027-tickets-2003450444210
-URL:https://www.eventbrite.com/e/paediatric-gp-update-symposium-2027-tickets-2003450444210
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-98a0b66a4415@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Unheard: The Medical Practice of Silencing
-LOCATION:Rewley House Mawby Pavilion and Online\, 1 Wellington Square
-DESCRIPTION:"There's really no such thing as the 'voiceless'. There are only the deliberately silenced\, or the preferably unheard." --Arundhati Roy | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/unheard-the-medical-practice-of-silencing-tickets-2005497951359
-URL:https://www.eventbrite.co.uk/e/unheard-the-medical-practice-of-silencing-tickets-2005497951359
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-26dc48fcf819@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Oxfordshire Domestic Abuse Conference 2027
-LOCATION:The King's Centre\, Oxford\, Osney Mead
-DESCRIPTION:Join local experts in person to share ideas\, build connections and help tackle domestic abuse across Oxfordshire. | Cost: Check event page | From Headington: 20–25 min direct 400 bus across city | Link: https://www.eventbrite.co.uk/e/oxfordshire-domestic-abuse-conference-2027-tickets-2005035621518
-URL:https://www.eventbrite.co.uk/e/oxfordshire-domestic-abuse-conference-2027-tickets-2005035621518
-END:VEVENT
-BEGIN:VEVENT
-UID:series-blackbird-leys-craft-2027-01-14@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Blackbird Leys Library — Adult Craft Session
-LOCATION:Blackbird Leys Library
-DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-botley-adult-craft-2027-01-14@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Botley Library — Adult Craft Club
-LOCATION:Botley Library\, West Way Square
-DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-thursday-club-2027-01-14@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Headington Library — The Thursday Library Club
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-0909d0c5d5a6@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:SHARE Oxford Makespace Repair Cafe
-LOCATION:Makespace Oxford\, 1 Aristotle Lane
-DESCRIPTION:SHARE Oxford Repair Cafe - our volunteers will help you fix your stuff including electricals\, bikes\, clothes and more! | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/share-oxford-makespace-repair-cafe-tickets-2003599458917
-URL:https://www.eventbrite.co.uk/e/share-oxford-makespace-repair-cafe-tickets-2003599458917
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-lang-cafe-2027-01-19@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Headington Library — Language Café
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:clayhouse-jan-2027-course@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270121
-SUMMARY:Oxford Clayhouse — Spring All-Levels Pottery Courses Start
-LOCATION:Oxford Clayhouse\, North Parade
-DESCRIPTION:Multi-week wheel-throwing & hand-building blocks kick off around Jan 19–20. Multi-week courses are one of the best ways to actually make friends. | Cost: Paid course | From Headington: 18 min cycle / bus via High St | Link: https://www.oxfordclayhouse.co.uk/
-URL:https://www.oxfordclayhouse.co.uk/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-54d5e4092ac4@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:STFC Early Careers Open Evening 2027 -Rutherford Appleton Laboratory
-LOCATION:Rutherford Appleton Laboratory\, Fermi Avenue
-DESCRIPTION:Discover exciting career paths at STFC’s Early Careers Open Evening! Explore opportunities\, meet experts\, & start your journey in science. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/stfc-early-careers-open-evening-2027-rutherford-appleton-laboratory-tickets-1996638030096
-URL:https://www.eventbrite.co.uk/e/stfc-early-careers-open-evening-2027-rutherford-appleton-laboratory-tickets-1996638030096
-END:VEVENT
-BEGIN:VEVENT
-UID:series-ori-orientate-2027-01-20@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
-LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
-DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
-URL:https://ori.ox.ac.uk/oreintate-seminar/
-END:VEVENT
-BEGIN:VEVENT
-UID:series-blackbird-leys-craft-2027-01-21@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Blackbird Leys Library — Adult Craft Session
-LOCATION:Blackbird Leys Library
-DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-botley-adult-craft-2027-01-21@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Botley Library — Adult Craft Club
-LOCATION:Botley Library\, West Way Square
-DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-thursday-club-2027-01-21@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Headington Library — The Thursday Library Club
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-08371b83a05f@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:Activate Rugby Academy Boys Open Event
-LOCATION:Harcourt Hill Campus\, Harcourt Hill
-DESCRIPTION:Come and find out about our rugby and academic programmes for boys 16-18. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/activate-rugby-academy-boys-open-event-tickets-1994929299236
-URL:https://www.eventbrite.co.uk/e/activate-rugby-academy-boys-open-event-tickets-1994929299236
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-a1f5ad7aaabc@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:Activate Rugby Academy Girls Open Event
-LOCATION:Harcourt Hill Campus\, Harcourt Hill
-DESCRIPTION:Come and find out about our rugby and academic programmes for girls 16-18. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/activate-rugby-academy-girls-open-event-tickets-1994929385494
-URL:https://www.eventbrite.co.uk/e/activate-rugby-academy-girls-open-event-tickets-1994929385494
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-lang-cafe-2027-01-26@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:Headington Library — Language Café
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:brookes-research-panel-2027-01-27@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:Research Student Life Panel Discussion (Headington / Hybrid)
-LOCATION:Oxford Brookes University (Headington / Hybrid)
-DESCRIPTION:Useful if you're curious about local university research culture right in Headington. | Cost: Free | From Headington: 5–10 min walk / online | Link: https://www.brookes.ac.uk/about-brookes/events
-URL:https://www.brookes.ac.uk/about-brookes/events
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-b4f55a1cf943@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-SUMMARY:Pastoral Care - Divine Spaces or Wounding Encounters
-LOCATION:The Barns Cafe\, Northcourt Road
-DESCRIPTION:An exploration of the role and challenges of all ministers of pastoral care\, emphasising our call to witness Christ. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/pastoral-care-divine-spaces-or-wounding-encounters-tickets-1999488111767
-URL:https://www.eventbrite.co.uk/e/pastoral-care-divine-spaces-or-wounding-encounters-tickets-1999488111767
-END:VEVENT
-BEGIN:VEVENT
-UID:series-blackbird-leys-craft-2027-01-28@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Blackbird Leys Library — Adult Craft Session
-LOCATION:Blackbird Leys Library
-DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-botley-adult-craft-2027-01-28@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Botley Library — Adult Craft Club
-LOCATION:Botley Library\, West Way Square
-DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-thursday-club-2027-01-28@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Headington Library — The Thursday Library Club
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-379d05965386@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Leading an ET case management strategy
-LOCATION:Leonardo Royal Hotel Oxford\, Godstow Road
-DESCRIPTION:Practical strategies for managing Employment Tribunal claims\, stakeholder expectations and evidence throughout the life of a case. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/leading-an-et-case-management-strategy-tickets-1997547632742
-URL:https://www.eventbrite.co.uk/e/leading-an-et-case-management-strategy-tickets-1997547632742
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-9982a1ef78af@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:Mariachi Las Adelitas: The World's Music at Oxford 10thAnniversary Festival
-LOCATION:The Auditorium\, St John's College
-DESCRIPTION:Fiery Mexican folk with the multicultural mariachi | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/mariachi-las-adelitas-the-worlds-music-at-oxford-10thanniversary-festival-tickets-2004110958827
-URL:https://www.eventbrite.co.uk/e/mariachi-las-adelitas-the-worlds-music-at-oxford-10thanniversary-festival-tickets-2004110958827
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-211169da49c8@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Jasdeep Singh Degun: The World's Music at Oxford 10th Anniversary Festival
-LOCATION:The Auditorium\, St John's College
-DESCRIPTION:A recital of classical Hindustani raags on sitar\, with tabla by Pandit Sanju Sahai | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/jasdeep-singh-degun-the-worlds-music-at-oxford-10th-anniversary-festival-tickets-2004111475372
-URL:https://www.eventbrite.co.uk/e/jasdeep-singh-degun-the-worlds-music-at-oxford-10th-anniversary-festival-tickets-2004111475372
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-5b53671e6ea5@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Mwalimu Oxpress: The World's Music at Oxford 10th Anniversary Festival
-LOCATION:Garden Quad Reception Room\, St John's College
-DESCRIPTION:The legendary event returns for a family-friendly celebration of Oxford’s African culture | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/mwalimu-oxpress-the-worlds-music-at-oxford-10th-anniversary-festival-tickets-2004112086199
-URL:https://www.eventbrite.co.uk/e/mwalimu-oxpress-the-worlds-music-at-oxford-10th-anniversary-festival-tickets-2004112086199
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-2141efadcc64@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Noura Mint Seymali: The World's Music at Oxford 10th Anniversary Festival
-LOCATION:The Auditorium\, St John's College
-DESCRIPTION:Roaring psychedelic desert rock from Mauritania | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/noura-mint-seymali-the-worlds-music-at-oxford-10th-anniversary-festival-tickets-2004111761227
-URL:https://www.eventbrite.co.uk/e/noura-mint-seymali-the-worlds-music-at-oxford-10th-anniversary-festival-tickets-2004111761227
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-lang-cafe-2027-02-02@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-SUMMARY:Headington Library — Language Café
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-f99711fdf921@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-SUMMARY:Strachey Lecture - Professor Ryan O'Donnell
-LOCATION:Oxford University Museum of Natural History\, Parks Road
-DESCRIPTION:Strachey Lecture: Professor Ryan O'Donnell\, Carnegie Mellon University\, USA | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.com/e/strachey-lecture-professor-ryan-odonnell-tickets-2004024748971
-URL:https://www.eventbrite.com/e/strachey-lecture-professor-ryan-odonnell-tickets-2004024748971
-END:VEVENT
-BEGIN:VEVENT
-UID:series-ori-orientate-2027-02-03@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
-LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
-DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
-URL:https://ori.ox.ac.uk/oreintate-seminar/
-END:VEVENT
-BEGIN:VEVENT
-UID:series-blackbird-leys-craft-2027-02-04@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Blackbird Leys Library — Adult Craft Session
-LOCATION:Blackbird Leys Library
-DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-botley-adult-craft-2027-02-04@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Botley Library — Adult Craft Club
-LOCATION:Botley Library\, West Way Square
-DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-thursday-club-2027-02-04@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Headington Library — The Thursday Library Club
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-0bce3a988298@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270207
-SUMMARY:Oxford Clinical AI Hackathon
-LOCATION:John Radcliffe Hospital\, Headley Way
-DESCRIPTION:Three days. Real clinical problems. Working prototypes to take away. | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.co.uk/e/oxford-clinical-ai-hackathon-tickets-2005375064802
-URL:https://www.eventbrite.co.uk/e/oxford-clinical-ai-hackathon-tickets-2005375064802
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-lang-cafe-2027-02-09@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:Headington Library — Language Café
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-f97fdb2175bf@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:2027 LGBT+ History Month Lecture\, University of Oxford
-LOCATION:Jesus College\, Turl Street
-DESCRIPTION:Join us in person at the University of Oxford to celebrate LGBT+ history\, share stories and spark conversation. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.com/e/2027-lgbt-history-month-lecture-university-of-oxford-tickets-2004379530131
-URL:https://www.eventbrite.com/e/2027-lgbt-history-month-lecture-university-of-oxford-tickets-2004379530131
-END:VEVENT
-BEGIN:VEVENT
-UID:series-blackbird-leys-craft-2027-02-11@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:Blackbird Leys Library — Adult Craft Session
-LOCATION:Blackbird Leys Library
-DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-botley-adult-craft-2027-02-11@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:Botley Library — Adult Craft Club
-LOCATION:Botley Library\, West Way Square
-DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-thursday-club-2027-02-11@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:Headington Library — The Thursday Library Club
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-lang-cafe-2027-02-16@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
-SUMMARY:Headington Library — Language Café
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:series-ori-orientate-2027-02-17@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
-LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
-DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
-URL:https://ori.ox.ac.uk/oreintate-seminar/
-END:VEVENT
-BEGIN:VEVENT
-UID:series-blackbird-leys-craft-2027-02-18@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Blackbird Leys Library — Adult Craft Session
-LOCATION:Blackbird Leys Library
-DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-botley-adult-craft-2027-02-18@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Botley Library — Adult Craft Club
-LOCATION:Botley Library\, West Way Square
-DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-thursday-club-2027-02-18@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Headington Library — The Thursday Library Club
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-lang-cafe-2027-02-23@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:Headington Library — Language Café
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-686be4394261@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:The future is artificial\; nursing care must remain human
-LOCATION:Clerici Learning Studio (CLC 1.12)\, Clerici Building
-DESCRIPTION:Join us for this open lecture exploring how artificial intelligence is transforming healthcare\, and what it means for patients and nurses. | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.co.uk/e/the-future-is-artificial-nursing-care-must-remain-human-tickets-2006478121073
-URL:https://www.eventbrite.co.uk/e/the-future-is-artificial-nursing-care-must-remain-human-tickets-2006478121073
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-963540bdb912@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:When Health Divides Us: Trust\, Misinformation and Community
-LOCATION:Kellogg College (The Hub)\, 60-62 Banbury Road
-DESCRIPTION:This event explores the relationship between polarisation\, trust\, and health\, through perspectives from politics and public health. | Cost: Check event page | From Headington: Oxford City (bus / cycle from Headington) | Link: https://www.eventbrite.co.uk/e/when-health-divides-us-trust-misinformation-and-community-tickets-2003055847962
-URL:https://www.eventbrite.co.uk/e/when-health-divides-us-trust-misinformation-and-community-tickets-2003055847962
-END:VEVENT
-BEGIN:VEVENT
-UID:series-blackbird-leys-craft-2027-02-25@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
-SUMMARY:Blackbird Leys Library — Adult Craft Session
-LOCATION:Blackbird Leys Library
-DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-botley-adult-craft-2027-02-25@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
-SUMMARY:Botley Library — Adult Craft Club
-LOCATION:Botley Library\, West Way Square
-DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
-END:VEVENT
-BEGIN:VEVENT
-UID:series-headington-library-thursday-club-2027-02-25@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
-SUMMARY:Headington Library — The Thursday Library Club
-LOCATION:Headington Library\, Bury Knowle Park
-DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-29331cf164ba@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
-SUMMARY:JRF Research Showcase
-LOCATION:Kellogg College (Mawby Room)\, 60-62 Banbury Road
-DESCRIPTION:Insights into the research careers of Kellogg Fellows. | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.co.uk/e/jrf-research-showcase-tickets-2004662184558
-URL:https://www.eventbrite.co.uk/e/jrf-research-showcase-tickets-2004662184558
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-a632d9f0e0b0@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:The People Behind the Data: Unlocking Human Potential in the Age of AI
-LOCATION:Kellogg College (The Hub)\, 60-62 Banbury Road
-DESCRIPTION:Join Oxford’s Chief Data Officer\, Hanna Earls\, to explore how AI\, human ingenuity and compassionate leadership can unlock human potential. | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.co.uk/e/the-people-behind-the-data-unlocking-human-potential-in-the-age-of-ai-tickets-2006828805981
-URL:https://www.eventbrite.co.uk/e/the-people-behind-the-data-unlocking-human-potential-in-the-age-of-ai-tickets-2006828805981
-END:VEVENT
-BEGIN:VEVENT
-UID:series-ori-orientate-2027-03-03@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270304
-SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
-LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
-DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
-URL:https://ori.ox.ac.uk/oreintate-seminar/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-47ae062def18@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
-SUMMARY:AI Ecosystem Roundtable with Marnie Wills\, Business With AI Strategist
-LOCATION:The Stables at The Moat\, Northampton Road
-DESCRIPTION:B4 AI Roundtable hosted at B4 HQ. | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.co.uk/e/ai-ecosystem-roundtable-with-marnie-wills-business-with-ai-strategist-tickets-1987920025309
-URL:https://www.eventbrite.co.uk/e/ai-ecosystem-roundtable-with-marnie-wills-business-with-ai-strategist-tickets-1987920025309
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-69d95cd53e65@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
-SUMMARY:The Measure of Everything: How Data Created the Modern World\, Tim Harford
-LOCATION:The Sheldonian Theatre\, Broad Street
-DESCRIPTION:The Measure of Everything: How Data Created the Modern World\, with Tim Harford | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.co.uk/e/the-measure-of-everything-how-data-created-the-modern-world-tim-harford-tickets-2004436593810
-URL:https://www.eventbrite.co.uk/e/the-measure-of-everything-how-data-created-the-modern-world-tim-harford-tickets-2004436593810
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-f261308eda0f@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270324
-DTEND;VALUE=DATE:20270325
-SUMMARY:Lifelike Shakespeare
-LOCATION:Clerici Learning Studio (CLC 1.12)\, Clerici Building
-DESCRIPTION:Join us for this open lecture about what Shakespeare’s plays can tell us about artificial life. | Cost: Check event page | From Headington: 15 min bus (400 / U1) or cycle from Headington | Link: https://www.eventbrite.co.uk/e/lifelike-shakespeare-tickets-2005463979749
-URL:https://www.eventbrite.co.uk/e/lifelike-shakespeare-tickets-2005463979749
-END:VEVENT
-BEGIN:VEVENT
-UID:milestone-artweeks-2027-oxford@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270517
-SUMMARY:Oxfordshire Artweeks — Oxford City Open Studios
-LOCATION:Studios & galleries across Oxford City (including Headington & East Oxford)
-DESCRIPTION:Flagship annual festival (county-wide May 1–23). Walk into local potters'\, painters'\, and printmakers' studios and chat directly with artists. | Cost: Free | From Headington: Walk / 10–15 min cycle across Oxford | Link: https://www.artweeks.org/
-URL:https://www.artweeks.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:milestone-ox-openday-june-2027@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
-SUMMARY:Oxford University Open Day (Summer Day 1)
-LOCATION:University Departments & Colleges (Parks Rd / Science Area)
-DESCRIPTION:Confirmed 2027 date. Great chance to tour Engineering Science\, Robotics\, and Computer Science labs and attend open taster talks. Check departmental booking pages by May. | Cost: Free | From Headington: 15 min bus (400 / U1) or cycle | Link: https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
-URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
-END:VEVENT
-BEGIN:VEVENT
-UID:milestone-ox-openday-july-2027@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
-SUMMARY:Oxford University Open Day (Summer Day 2)
-LOCATION:University Departments & Colleges (Parks Rd / Science Area)
-DESCRIPTION:Second summer open day. Ideal backup if you miss June 30. | Cost: Free | From Headington: 15 min bus (400 / U1) or cycle | Link: https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
-URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
-END:VEVENT
-BEGIN:VEVENT
-UID:milestone-open-doors-sept-2027@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270913
-SUMMARY:Oxford Open Doors 2027 (Centenary Weekend Watch)
-LOCATION:Historic Colleges\, Labs & Hidden Spaces across Oxford
-DESCRIPTION:Oxford Preservation Trust's annual free weekend (2027 is their 100th anniversary!). Exact weekend is normally announced mid-summer — daily refresh watches this page. | Cost: Free | From Headington: 15 min bus / walk | Link: https://www.oxfordpreservation.org.uk/oxford-open-doors
-URL:https://www.oxfordpreservation.org.uk/oxford-open-doors
-END:VEVENT
-BEGIN:VEVENT
-UID:milestone-ox-openday-sept-2027@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270918
-SUMMARY:Oxford University Open Day (September)
-LOCATION:University Departments & Colleges (Parks Rd / Science Area)
-DESCRIPTION:Confirmed September 2027 date — put a reminder 4 weeks ahead so you don't miss it again! | Cost: Free | From Headington: 15 min bus (400 / U1) or cycle | Link: https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
-URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
-END:VEVENT
-BEGIN:VEVENT
-UID:milestone-if-oxford-oct-2027@oxford-radar.local
-DTSTAMP:20261217T164542Z
-DTSTART;VALUE=DATE:20271015
-DTEND;VALUE=DATE:20271101
-SUMMARY:IF Oxford — Science & Ideas Festival
-LOCATION:Venues across Oxford (Science Area\, Libraries\, Museums)
-DESCRIPTION:100+ hands-on robotics\, engineering\, AI\, and art-meets-science events every October. Programme typically drops late August/September. | Cost: Mostly Free / PWYC | From Headington: Various across Oxford | Link: https://if-oxford.com/
-URL:https://if-oxford.com/
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Oxford Radar//Headington Event Planner//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oxford Radar (AI, Robotics, Pottery & Art)
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:series-headington-library-lang-cafe-2027-01-05@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Headington Library — Language Café
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-ori-orientate-2027-01-06@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
+LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
+DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
+URL:https://ori.ox.ac.uk/oreintate-seminar/
+END:VEVENT
+BEGIN:VEVENT
+UID:series-blackbird-leys-craft-2027-01-07@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Blackbird Leys Library — Adult Craft Session
+LOCATION:Blackbird Leys Library
+DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-botley-adult-craft-2027-01-07@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Botley Library — Adult Craft Club
+LOCATION:Botley Library\, West Way Square
+DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-thursday-club-2027-01-07@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Headington Library — The Thursday Library Club
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-lang-cafe-2027-01-12@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Headington Library — Language Café
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:brookes-computing-leadership-2027-01-12@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:The Big Computing Leadership Conference 2027
+LOCATION:Oxford Brookes University\, Headington Campus
+DESCRIPTION:Right on your doorstep in Headington! Good early tech networking right as you arrive. | Cost: Check ticket page | From Headington: 5–10 min walk in Headington | Link: https://www.brookes.ac.uk/about-brookes/events
+URL:https://www.brookes.ac.uk/about-brookes/events
+END:VEVENT
+BEGIN:VEVENT
+UID:series-blackbird-leys-craft-2027-01-14@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Blackbird Leys Library — Adult Craft Session
+LOCATION:Blackbird Leys Library
+DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-botley-adult-craft-2027-01-14@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Botley Library — Adult Craft Club
+LOCATION:Botley Library\, West Way Square
+DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-thursday-club-2027-01-14@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Headington Library — The Thursday Library Club
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-lang-cafe-2027-01-19@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Headington Library — Language Café
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:clayhouse-jan-2027-course@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270121
+SUMMARY:Oxford Clayhouse — Spring All-Levels Pottery Courses Start
+LOCATION:Oxford Clayhouse\, North Parade
+DESCRIPTION:Multi-week wheel-throwing & hand-building blocks kick off around Jan 19–20. Multi-week courses are one of the best ways to actually make friends. | Cost: Paid course | From Headington: 18 min cycle / bus via High St | Link: https://www.oxfordclayhouse.co.uk/
+URL:https://www.oxfordclayhouse.co.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:series-ori-orientate-2027-01-20@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
+LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
+DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
+URL:https://ori.ox.ac.uk/oreintate-seminar/
+END:VEVENT
+BEGIN:VEVENT
+UID:series-blackbird-leys-craft-2027-01-21@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Blackbird Leys Library — Adult Craft Session
+LOCATION:Blackbird Leys Library
+DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-botley-adult-craft-2027-01-21@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Botley Library — Adult Craft Club
+LOCATION:Botley Library\, West Way Square
+DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-thursday-club-2027-01-21@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Headington Library — The Thursday Library Club
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-lang-cafe-2027-01-26@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Headington Library — Language Café
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:brookes-research-panel-2027-01-27@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Research Student Life Panel Discussion (Headington / Hybrid)
+LOCATION:Oxford Brookes University (Headington / Hybrid)
+DESCRIPTION:Useful if you're curious about local university research culture right in Headington. | Cost: Free | From Headington: 5–10 min walk / online | Link: https://www.brookes.ac.uk/about-brookes/events
+URL:https://www.brookes.ac.uk/about-brookes/events
+END:VEVENT
+BEGIN:VEVENT
+UID:series-blackbird-leys-craft-2027-01-28@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Blackbird Leys Library — Adult Craft Session
+LOCATION:Blackbird Leys Library
+DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-botley-adult-craft-2027-01-28@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Botley Library — Adult Craft Club
+LOCATION:Botley Library\, West Way Square
+DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-thursday-club-2027-01-28@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Headington Library — The Thursday Library Club
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-lang-cafe-2027-02-02@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Headington Library — Language Café
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-ori-orientate-2027-02-03@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
+LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
+DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
+URL:https://ori.ox.ac.uk/oreintate-seminar/
+END:VEVENT
+BEGIN:VEVENT
+UID:series-blackbird-leys-craft-2027-02-04@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Blackbird Leys Library — Adult Craft Session
+LOCATION:Blackbird Leys Library
+DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-botley-adult-craft-2027-02-04@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Botley Library — Adult Craft Club
+LOCATION:Botley Library\, West Way Square
+DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-thursday-club-2027-02-04@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Headington Library — The Thursday Library Club
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-lang-cafe-2027-02-09@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Headington Library — Language Café
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-blackbird-leys-craft-2027-02-11@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Blackbird Leys Library — Adult Craft Session
+LOCATION:Blackbird Leys Library
+DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-botley-adult-craft-2027-02-11@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Botley Library — Adult Craft Club
+LOCATION:Botley Library\, West Way Square
+DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-thursday-club-2027-02-11@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Headington Library — The Thursday Library Club
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-lang-cafe-2027-02-16@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Headington Library — Language Café
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-ori-orientate-2027-02-17@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
+LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
+DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
+URL:https://ori.ox.ac.uk/oreintate-seminar/
+END:VEVENT
+BEGIN:VEVENT
+UID:series-blackbird-leys-craft-2027-02-18@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Blackbird Leys Library — Adult Craft Session
+LOCATION:Blackbird Leys Library
+DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-botley-adult-craft-2027-02-18@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Botley Library — Adult Craft Club
+LOCATION:Botley Library\, West Way Square
+DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-thursday-club-2027-02-18@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Headington Library — The Thursday Library Club
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-lang-cafe-2027-02-23@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Headington Library — Language Café
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Super low-pressure local evening drop-in right in Bury Knowle Park — great way to meet neighbours. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-blackbird-leys-craft-2027-02-25@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Blackbird Leys Library — Adult Craft Session
+LOCATION:Blackbird Leys Library
+DESCRIPTION:Friendly afternoon adult crafting group\; confirm weekly dates on the council portal. | Cost: Free | From Headington: Bus / 15 min cycle | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-botley-adult-craft-2027-02-25@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Botley Library — Adult Craft Club
+LOCATION:Botley Library\, West Way Square
+DESCRIPTION:Bring your own sketching\, knitting\, embroidery\, or craft project and chat over making. | Cost: Free | From Headington: Direct 400 bus across town (~25 min) | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
+END:VEVENT
+BEGIN:VEVENT
+UID:series-headington-library-thursday-club-2027-02-25@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Headington Library — The Thursday Library Club
+LOCATION:Headington Library\, Bury Knowle Park
+DESCRIPTION:Weekly evening community hour at your local branch. | Cost: Free | From Headington: Walkable in Headington | Link: https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-library/headington-library
+END:VEVENT
+BEGIN:VEVENT
+UID:series-ori-orientate-2027-03-03@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
+LOCATION:Oxford Robotics Institute\, Walton Well Rd / Parks Rd
+DESCRIPTION:Look for external speaker talks marked open to the wider university/public community on ori.ox.ac.uk. | Cost: Free | From Headington: 15–20 min cycle or bus | Link: https://ori.ox.ac.uk/oreintate-seminar/
+URL:https://ori.ox.ac.uk/oreintate-seminar/
+END:VEVENT
+BEGIN:VEVENT
+UID:milestone-artweeks-2027-oxford@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270517
+SUMMARY:Oxfordshire Artweeks — Oxford City Open Studios
+LOCATION:Studios & galleries across Oxford City (including Headington & East Oxford)
+DESCRIPTION:Flagship annual festival (county-wide May 1–23). Walk into local potters'\, painters'\, and printmakers' studios and chat directly with artists. | Cost: Free | From Headington: Walk / 10–15 min cycle across Oxford | Link: https://www.artweeks.org/
+URL:https://www.artweeks.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:milestone-ox-openday-june-2027@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Oxford University Open Day (Summer Day 1)
+LOCATION:University Departments & Colleges (Parks Rd / Science Area)
+DESCRIPTION:Confirmed 2027 date. Great chance to tour Engineering Science\, Robotics\, and Computer Science labs and attend open taster talks. Check departmental booking pages by May. | Cost: Free | From Headington: 15 min bus (400 / U1) or cycle | Link: https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
+URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
+END:VEVENT
+BEGIN:VEVENT
+UID:milestone-ox-openday-july-2027@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Oxford University Open Day (Summer Day 2)
+LOCATION:University Departments & Colleges (Parks Rd / Science Area)
+DESCRIPTION:Second summer open day. Ideal backup if you miss June 30. | Cost: Free | From Headington: 15 min bus (400 / U1) or cycle | Link: https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
+URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
+END:VEVENT
+BEGIN:VEVENT
+UID:milestone-open-doors-sept-2027@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Oxford Open Doors 2027 (Centenary Weekend Watch)
+LOCATION:Historic Colleges\, Labs & Hidden Spaces across Oxford
+DESCRIPTION:Oxford Preservation Trust's annual free weekend (2027 is their 100th anniversary!). Exact weekend is normally announced mid-summer — daily refresh watches this page. | Cost: Free | From Headington: 15 min bus / walk | Link: https://www.oxfordpreservation.org.uk/oxford-open-doors
+URL:https://www.oxfordpreservation.org.uk/oxford-open-doors
+END:VEVENT
+BEGIN:VEVENT
+UID:milestone-ox-openday-sept-2027@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Oxford University Open Day (September)
+LOCATION:University Departments & Colleges (Parks Rd / Science Area)
+DESCRIPTION:Confirmed September 2027 date — put a reminder 4 weeks ahead so you don't miss it again! | Cost: Free | From Headington: 15 min bus (400 / U1) or cycle | Link: https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
+URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
+END:VEVENT
+BEGIN:VEVENT
+UID:milestone-if-oxford-oct-2027@oxford-radar.local
+DTSTAMP:20261217T165136Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271101
+SUMMARY:IF Oxford — Science & Ideas Festival
+LOCATION:Venues across Oxford (Science Area\, Libraries\, Museums)
+DESCRIPTION:100+ hands-on robotics\, engineering\, AI\, and art-meets-science events every October. Programme typically drops late August/September. | Cost: Mostly Free / PWYC | From Headington: Various across Oxford | Link: https://if-oxford.com/
+URL:https://if-oxford.com/
+END:VEVENT
+END:VCALENDAR
