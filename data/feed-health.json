@@ -1,38 +1,34 @@
 {
-  "generated_at": "2026-12-17T17:10:26Z",
+  "generated_at": "2026-12-17T17:14:16Z",
   "offline": false,
   "sources": [
     {
       "id": "eventbrite-oxford-ai",
       "name": "Eventbrite Oxford (AI & Tech)",
       "url": "https://www.eventbrite.co.uk/d/united-kingdom--oxford/artificial-intelligence/",
-      "status": "unavailable",
-      "fetched_count": 0,
-      "error": "HTTP Error 405: Not Allowed"
+      "status": "ok",
+      "fetched_count": 6
     },
     {
       "id": "eventbrite-oxford-robotics",
       "name": "Eventbrite Oxford (Robotics & Eng)",
       "url": "https://www.eventbrite.co.uk/d/united-kingdom--oxford/robotics/",
-      "status": "unavailable",
-      "fetched_count": 0,
-      "error": "HTTP Error 405: Not Allowed"
+      "status": "ok",
+      "fetched_count": 7
     },
     {
       "id": "eventbrite-oxford-pottery",
       "name": "Eventbrite Oxford (Pottery & Craft)",
       "url": "https://www.eventbrite.co.uk/d/united-kingdom--oxford/pottery/",
-      "status": "unavailable",
-      "fetched_count": 0,
-      "error": "HTTP Error 405: Not Allowed"
+      "status": "ok",
+      "fetched_count": 12
     },
     {
       "id": "eventbrite-oxford-art",
       "name": "Eventbrite Oxford (Free Art & Workshops)",
       "url": "https://www.eventbrite.co.uk/d/united-kingdom--oxford/free--art--events/",
-      "status": "unavailable",
-      "fetched_count": 0,
-      "error": "HTTP Error 405: Not Allowed"
+      "status": "ok",
+      "fetched_count": 20
     },
     {
       "id": "oxford-martin",
@@ -52,8 +48,9 @@
       "id": "old-fire-station",
       "name": "Arts at the Old Fire Station",
       "url": "https://oldfirestation.org.uk/whats-on/",
-      "status": "ok",
-      "fetched_count": 11
+      "status": "unavailable",
+      "fetched_count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "ovada",
