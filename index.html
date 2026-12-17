@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oxford Radar — Headington Event &amp; Social Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">OX3</div>
+        <div>
+          <h1>Oxford Radar</h1>
+          <p class="subtitle">AI, Robotics, Pottery, Libraries &amp; Art — curated for <strong>Headington</strong></p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="refresh-pill" id="refreshPill" title="Updated automatically every morning via GitHub Actions">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="refreshText">Loading feed…</span>
+        </div>
+        <a class="btn btn-secondary" href="data/oxford-radar.ics" download="oxford-radar.ics" title="Import or subscribe to all events in Google or Apple Calendar">
+          📅 Full Calendar (.ics)
+        </a>
+        <button class="btn btn-primary" id="exportSavedBtn" type="button" title="Download an .ics file with only your starred events">
+          ★ Export My Plan (<span id="savedCountTop">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Quick Visual Stats -->
+    <section class="stats-strip" aria-label="Overview stats">
+      <div class="stat-card">
+        <span class="stat-label">Coming Up (Filtered)</span>
+        <strong class="stat-value" id="statVisible">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Free Events</span>
+        <strong class="stat-value stat-free" id="statFree">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">In / Near Headington</span>
+        <strong class="stat-value" id="statNearby">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">My Planned Events</span>
+        <strong class="stat-value stat-planned" id="statPlanned">0</strong>
+      </div>
+    </section>
+
+    <!-- Annual Milestones Strip -->
+    <section class="milestones-section" aria-labelledby="milestonesHeading">
+      <div class="section-head">
+        <div>
+          <h2 id="milestonesHeading">2027 Big Milestones — Never Miss September Again</h2>
+          <p class="section-sub">Key annual Oxford dates tracked automatically so you can book and plan months ahead.</p>
+        </div>
+      </div>
+      <div class="milestones-grid" id="milestonesGrid"></div>
+    </section>
+
+    <!-- Unified Filter & View Bar -->
+    <section class="controls-bar" aria-label="Filter and view controls">
+      <div class="controls-row">
+        <div class="filter-pills" role="group" aria-label="Quick filters">
+          <button class="pill active" data-filter="all" type="button">Everything</button>
+          <button class="pill" data-filter="free" type="button">Free Only</button>
+          <button class="pill" data-filter="nearby" type="button">Near Headington</button>
+          <button class="pill" data-filter="tech" type="button">AI, Robotics &amp; Eng</button>
+          <button class="pill" data-filter="creative" type="button">Pottery, Craft &amp; Art</button>
+          <button class="pill" data-filter="saved" type="button">★ My Planned (<span id="savedCountPill">0</span>)</button>
+        </div>
+
+        <div class="view-switcher" role="group" aria-label="Display mode">
+          <button class="view-btn active" data-view="timeline" type="button">Timeline</button>
+          <button class="view-btn" data-view="calendar" type="button">Month Grid</button>
+          <button class="view-btn" data-view="hubs" type="button">Oxford Hubs</button>
+        </div>
+      </div>
+
+      <div class="search-row">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search e.g. pottery, robotics, library, Brookes, Ashmolean, AI…"
+          aria-label="Search events"
+        />
+        <span class="legend">
+          <i class="dot dot-tech"></i> AI &amp; Eng
+          <i class="dot dot-craft"></i> Pottery &amp; Craft
+          <i class="dot dot-art"></i> Art &amp; Galleries
+          <i class="dot dot-milestone"></i> Annual Milestone
+        </span>
+      </div>
+    </section>
+
+    <!-- Main Views -->
+    <section id="timelineView" class="view-panel" aria-live="polite"></section>
+
+    <section id="calendarView" class="view-panel hidden" aria-live="polite">
+      <div class="cal-header">
+        <button class="btn btn-secondary" id="prevMonthBtn" type="button">← Prev</button>
+        <h2 id="calMonthTitle">January 2027</h2>
+        <button class="btn btn-secondary" id="nextMonthBtn" type="button">Next →</button>
+      </div>
+      <div class="cal-weekdays">
+        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="cal-day-detail" id="calDayDetail"></div>
+    </section>
+
+    <section id="hubsView" class="view-panel hidden" aria-live="polite">
+      <div class="section-head">
+        <div>
+          <h2>Oxford Communities &amp; Venues Watchlist</h2>
+          <p class="section-sub">Your core Oxford network — AI &amp; robotics circles, Headington spots, libraries, pottery studios, and free galleries.</p>
+        </div>
+      </div>
+      <div class="hubs-grid" id="hubsGrid"></div>
+    </section>
+
+    <!-- Feed Health Footer -->
+    <details class="health-drawer" id="healthDrawer">
+      <summary>Daily Auto-Refresh Source Status &amp; How It Works</summary>
+      <div class="health-body">
+        <p>
+          Every morning at <strong>06:30 UTC</strong>, GitHub Actions runs <code>scripts/fetch_events.py</code>,
+          checks Oxford event pages &amp; Eventbrite feeds, merges them with recurring library/seminar schedules and 2027 milestones,
+          and updates <code>data/events.json</code> and <code>data/oxford-radar.ics</code>.
+        </p>
+        <div class="health-grid" id="healthGrid"></div>
+      </div>
+    </details>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-17T16:45:42Z",
+  "offline": false,
+  "sources": [
+    {
+      "id": "eventbrite-oxford-ai",
+      "name": "Eventbrite Oxford (AI & Tech)",
+      "url": "https://www.eventbrite.co.uk/d/united-kingdom--oxford/artificial-intelligence/",
+      "status": "ok",
+      "fetched_count": 7
+    },
+    {
+      "id": "eventbrite-oxford-robotics",
+      "name": "Eventbrite Oxford (Robotics & Eng)",
+      "url": "https://www.eventbrite.co.uk/d/united-kingdom--oxford/robotics/",
+      "status": "ok_no_jsonld",
+      "fetched_count": 0
+    },
+    {
+      "id": "eventbrite-oxford-pottery",
+      "name": "Eventbrite Oxford (Pottery & Craft)",
+      "url": "https://www.eventbrite.co.uk/d/united-kingdom--oxford/pottery/",
+      "status": "ok_no_jsonld",
+      "fetched_count": 0
+    },
+    {
+      "id": "eventbrite-oxford-art",
+      "name": "Eventbrite Oxford (Free Art & Workshops)",
+      "url": "https://www.eventbrite.co.uk/d/united-kingdom--oxford/free--art--events/",
+      "status": "ok",
+      "fetched_count": 20
+    },
+    {
+      "id": "oxford-brookes",
+      "name": "Oxford Brookes Events (Headington)",
+      "url": "https://www.brookes.ac.uk/news-and-events/events",
+      "status": "unavailable",
+      "fetched_count": 0,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "oxford-martin",
+      "name": "Oxford Martin School",
+      "url": "https://www.oxfordmartin.ox.ac.uk/events/",
+      "status": "ok_no_jsonld",
+      "fetched_count": 0
+    },
+    {
+      "id": "modern-art-oxford",
+      "name": "Modern Art Oxford",
+      "url": "https://www.modernartoxford.org.uk/whats-on/",
+      "status": "ok_no_jsonld",
+      "fetched_count": 0
+    },
+    {
+      "id": "old-fire-station",
+      "name": "Arts at the Old Fire Station",
+      "url": "https://oldfirestation.org.uk/whats-on/",
+      "status": "ok_no_jsonld",
+      "fetched_count": 0
+    },
+    {
+      "id": "ovada",
+      "name": "OVADA Warehouse",
+      "url": "https://www.ovada.org.uk/",
+      "status": "ok_no_jsonld",
+      "fetched_count": 0
+    },
+    {
+      "id": "daily-info",
+      "name": "Daily Info Oxford",
+      "url": "https://www.dailyinfo.co.uk/whats-on",
+      "status": "ok_no_jsonld",
+      "fetched_count": 0
+    }
+  ]
+}
