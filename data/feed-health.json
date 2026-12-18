@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:37:51Z",
+  "generated_at": "2026-12-18T13:12:52Z",
   "offline": false,
   "sources": [
     {
@@ -45,8 +45,9 @@
       "id": "modern-art-oxford",
       "name": "Modern Art Oxford",
       "url": "https://www.modernartoxford.org.uk/whats-on/",
-      "status": "ok_no_jsonld",
-      "fetched_count": 0
+      "status": "unavailable",
+      "fetched_count": 0,
+      "error": "Remote end closed connection without response"
     },
     {
       "id": "old-fire-station",
