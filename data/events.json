@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T13:12:52Z",
-  "today_london": "2026-12-18",
+  "generated_at": "2026-12-19T12:40:04Z",
+  "today_london": "2026-12-19",
   "home_area": "Headington (OX3)",
   "stats": {
-    "total_events": 112,
-    "live_fetched": 14,
+    "total_events": 113,
+    "live_fetched": 15,
     "milestones": 6,
-    "free_events": 70
+    "free_events": 71
   },
   "events": [
     {
@@ -690,6 +690,28 @@
       "first_seen_at": "2026-12-17T17:18:05Z",
       "time_slot": "afternoon",
       "image": "assets/img/cat-gallery.jpg"
+    },
+    {
+      "id": "ev-647c5cab3fcd",
+      "title": "COP31 Debrief Panel: Dialogue Without Consensus – Where Next?",
+      "category": "tech",
+      "cost_tier": "free",
+      "cost_label": "Free",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time_label": "12:30pm",
+      "venue": "Oxford Martin School, 34 Broad Street",
+      "area": "central",
+      "travel_from_headington": "15 min bus (400 / U1) or cycle from Headington",
+      "booking_required": true,
+      "plan_tip": "Free public Oxford Martin School lecture/panel (register online or watch live stream).",
+      "social_vibe": "Public Oxford lecture",
+      "source_name": "Oxford Martin School",
+      "source_url": "https://www.oxfordmartin.ox.ac.uk/events/cop31-debrief",
+      "kind": "live",
+      "first_seen_at": "2026-12-19T12:40:04Z",
+      "time_slot": "afternoon",
+      "image": "assets/img/cat-tech.jpg"
     },
     {
       "id": "series-vishuddha-community-yoga-2027-01-21",
