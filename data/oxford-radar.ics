@@ -7,7 +7,7 @@ X-WR-CALNAME:Oxford Radar (AI, Robotics, Pottery & Art)
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:series-hrr-social-run-2027-01-04@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Headington RoadRunners — Monday Social 5k
@@ -17,7 +17,7 @@ URL:https://www.hrr.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-01-05@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Headington Library — Language Café
@@ -27,7 +27,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-01-06@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -37,7 +37,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-brookes-bouldering-headington-2027-01-06@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Oxford Brookes Climbing — Social Bouldering Nights
@@ -47,7 +47,7 @@ URL:https://www.brookes.ac.uk/brookes-sport/facilities/headington/climbing-wall
 END:VEVENT
 BEGIN:VEVENT
 UID:series-vishuddha-community-yoga-2027-01-07@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Vishuddha Yoga & WOCO — Community Yoga Classes
@@ -57,7 +57,7 @@ URL:https://www.vishuddhayoga.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-01-07@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -67,7 +67,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-01-07@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Botley Library — Adult Craft Club
@@ -77,7 +77,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-01-07@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Headington Library — The Thursday Library Club
@@ -87,7 +87,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-upp-indie-cinema-2027-01-08@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ultimate Picture Palace — East Oxford Indie Cinema Evenings
@@ -97,7 +97,7 @@ URL:https://uppcinema.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-open-galleries-weekend-2027-01-09@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Free Open Galleries Trail: Ashmolean\, Modern Art Oxford & Pitt Rivers
@@ -107,7 +107,7 @@ URL:https://www.modernartoxford.org.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-horspath-parkrun-2027-01-09@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Horspath parkrun — Grass 5k near Headington
@@ -117,7 +117,7 @@ URL:https://www.parkrun.org.uk/horspath/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-uni-parks-parkrun-2027-01-09@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:University Parks parkrun — Free Saturday 5k + Café Social
@@ -127,7 +127,7 @@ URL:https://www.parkrun.org.uk/universityparks/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-hrr-social-run-2027-01-11@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Headington RoadRunners — Monday Social 5k
@@ -137,7 +137,7 @@ URL:https://www.hrr.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:brookes-computing-leadership-2027-01-12@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The Big Computing Leadership Conference 2027
@@ -147,7 +147,7 @@ URL:https://www.brookes.ac.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-01-12@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Headington Library — Language Café
@@ -157,7 +157,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-brookes-bouldering-headington-2027-01-13@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Oxford Brookes Climbing — Social Bouldering Nights
@@ -167,7 +167,7 @@ URL:https://www.brookes.ac.uk/brookes-sport/facilities/headington/climbing-wall
 END:VEVENT
 BEGIN:VEVENT
 UID:series-vishuddha-community-yoga-2027-01-14@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Vishuddha Yoga & WOCO — Community Yoga Classes
@@ -177,7 +177,7 @@ URL:https://www.vishuddhayoga.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-01-14@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -187,7 +187,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-01-14@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Botley Library — Adult Craft Club
@@ -197,7 +197,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-01-14@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Headington Library — The Thursday Library Club
@@ -207,7 +207,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4822982fddb1@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deception: Every Secret Has a Story
@@ -217,7 +217,7 @@ URL:https://oldfirestation.org.uk/whats-on/deception-every-secret-has-a-story/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-horspath-parkrun-2027-01-16@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Horspath parkrun — Grass 5k near Headington
@@ -227,7 +227,7 @@ URL:https://www.parkrun.org.uk/horspath/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-uni-parks-parkrun-2027-01-16@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:University Parks parkrun — Free Saturday 5k + Café Social
@@ -237,7 +237,7 @@ URL:https://www.parkrun.org.uk/universityparks/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d20c1c9ae198@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Every Ghost Story Ever
@@ -247,7 +247,7 @@ URL:https://oldfirestation.org.uk/whats-on/every-ghost-story-ever/
 END:VEVENT
 BEGIN:VEVENT
 UID:shotover-headington-walk-2027-01-17@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Shotover Country Park Woodland Ridge Loop (From Headington)
@@ -257,7 +257,7 @@ URL:https://www.ramblers-oxon.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-hrr-social-run-2027-01-18@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Headington RoadRunners — Monday Social 5k
@@ -267,7 +267,7 @@ URL:https://www.hrr.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:clayhouse-jan-2027-course@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270121
 SUMMARY:Oxford Clayhouse — Spring All-Levels Pottery Courses
@@ -277,7 +277,7 @@ URL:https://www.oxfordclayhouse.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-01-19@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Headington Library — Language Café
@@ -287,7 +287,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-01-20@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -297,7 +297,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-brookes-bouldering-headington-2027-01-20@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Oxford Brookes Climbing — Social Bouldering Nights
@@ -307,7 +307,7 @@ URL:https://www.brookes.ac.uk/brookes-sport/facilities/headington/climbing-wall
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1baf4bf0bbb3@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270124
 SUMMARY:The Pillowman
@@ -317,7 +317,7 @@ URL:https://oldfirestation.org.uk/whats-on/the-pillowman-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-647c5cab3fcd@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:COP31 Debrief Panel: Dialogue Without Consensus – Where Next?
@@ -327,7 +327,7 @@ URL:https://www.oxfordmartin.ox.ac.uk/events/cop31-debrief
 END:VEVENT
 BEGIN:VEVENT
 UID:series-vishuddha-community-yoga-2027-01-21@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Vishuddha Yoga & WOCO — Community Yoga Classes
@@ -337,7 +337,7 @@ URL:https://www.vishuddhayoga.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-01-21@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -347,7 +347,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-01-21@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Botley Library — Adult Craft Club
@@ -357,7 +357,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-01-21@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Headington Library — The Thursday Library Club
@@ -367,7 +367,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-upp-indie-cinema-2027-01-22@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Ultimate Picture Palace — East Oxford Indie Cinema Evenings
@@ -377,7 +377,7 @@ URL:https://uppcinema.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-open-galleries-weekend-2027-01-23@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Free Open Galleries Trail: Ashmolean\, Modern Art Oxford & Pitt Rivers
@@ -387,7 +387,7 @@ URL:https://www.modernartoxford.org.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-horspath-parkrun-2027-01-23@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Horspath parkrun — Grass 5k near Headington
@@ -397,7 +397,7 @@ URL:https://www.parkrun.org.uk/horspath/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-uni-parks-parkrun-2027-01-23@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:University Parks parkrun — Free Saturday 5k + Café Social
@@ -407,7 +407,7 @@ URL:https://www.parkrun.org.uk/universityparks/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1289122ea98b@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Drawing Club – January
@@ -417,7 +417,7 @@ URL:https://oldfirestation.org.uk/whats-on/drawing-club-january/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-163705f9b54a@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Oxfordshire Climate Café
@@ -427,7 +427,7 @@ URL:https://oldfirestation.org.uk/whats-on/oxfordshire-climate-cafe-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:port-meadow-thames-walk-2027-01-24@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Port Meadow & River Thames Towpath Walk (to Wolvercote)
@@ -437,7 +437,7 @@ URL:https://www.ramblers.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-hrr-social-run-2027-01-25@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Headington RoadRunners — Monday Social 5k
@@ -447,7 +447,7 @@ URL:https://www.hrr.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-01-26@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Headington Library — Language Café
@@ -457,7 +457,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:brookes-research-panel-2027-01-27@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Research Student Life Panel (Headington / Hybrid)
@@ -467,7 +467,7 @@ URL:https://www.brookes.ac.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-brookes-bouldering-headington-2027-01-27@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Oxford Brookes Climbing — Social Bouldering Nights
@@ -477,7 +477,7 @@ URL:https://www.brookes.ac.uk/brookes-sport/facilities/headington/climbing-wall
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b9d0e01322b2@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Oxford Improv Festival: Festival Jam
@@ -487,7 +487,7 @@ URL:https://oldfirestation.org.uk/whats-on/oxford-improv-festival-festival-jam/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8b1078667fcc@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Oxford Improv Festival: Lifegame
@@ -497,7 +497,7 @@ URL:https://oldfirestation.org.uk/whats-on/oxford-improv-festival-lifegame/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-vishuddha-community-yoga-2027-01-28@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Vishuddha Yoga & WOCO — Community Yoga Classes
@@ -507,7 +507,7 @@ URL:https://www.vishuddhayoga.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-01-28@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -517,7 +517,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-01-28@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Botley Library — Adult Craft Club
@@ -527,7 +527,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-01-28@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Headington Library — The Thursday Library Club
@@ -537,7 +537,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a70d9051b37c@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Oxford Improv Festival: Intro to Clown and Play with Orson Hart (House of Improv)
@@ -547,7 +547,7 @@ URL:https://oldfirestation.org.uk/whats-on/oxford-improv-festival-house-of-impro
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c13cc2222a1a@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Oxford Improv Festival: Playing with Tactics with Matt Sparkes
@@ -557,7 +557,7 @@ URL:https://oldfirestation.org.uk/whats-on/oxford-improv-festival-character-tool
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4cb4bfc35045@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Oxford Improv Festival: Quirky Yurti + All-Stars 1
@@ -567,7 +567,7 @@ URL:https://oldfirestation.org.uk/whats-on/oxford-improv-festival-quirky-yurti-a
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f48ae71724ac@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Oxford Improv Festival: The Dead Secrets – Hickory Dickory Murder
@@ -577,7 +577,7 @@ URL:https://oldfirestation.org.uk/whats-on/oxford-improv-festival-the-dead-secre
 END:VEVENT
 BEGIN:VEVENT
 UID:series-horspath-parkrun-2027-01-30@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Horspath parkrun — Grass 5k near Headington
@@ -587,7 +587,7 @@ URL:https://www.parkrun.org.uk/horspath/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-uni-parks-parkrun-2027-01-30@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:University Parks parkrun — Free Saturday 5k + Café Social
@@ -597,7 +597,7 @@ URL:https://www.parkrun.org.uk/universityparks/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-hrr-social-run-2027-02-01@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Headington RoadRunners — Monday Social 5k
@@ -607,7 +607,7 @@ URL:https://www.hrr.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-02-02@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Headington Library — Language Café
@@ -617,7 +617,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-65a659cffab9@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:'Global public goods and catastrophic risks: from climate change to artificial intelligence' with Prof Scott Barrett
@@ -627,7 +627,7 @@ URL:https://www.oxfordmartin.ox.ac.uk/events/goods-risks
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-02-03@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -637,7 +637,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-brookes-bouldering-headington-2027-02-03@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Oxford Brookes Climbing — Social Bouldering Nights
@@ -647,7 +647,7 @@ URL:https://www.brookes.ac.uk/brookes-sport/facilities/headington/climbing-wall
 END:VEVENT
 BEGIN:VEVENT
 UID:series-vishuddha-community-yoga-2027-02-04@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Vishuddha Yoga & WOCO — Community Yoga Classes
@@ -657,7 +657,7 @@ URL:https://www.vishuddhayoga.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-02-04@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -667,7 +667,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-02-04@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Botley Library — Adult Craft Club
@@ -677,7 +677,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-02-04@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Headington Library — The Thursday Library Club
@@ -687,7 +687,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-upp-indie-cinema-2027-02-05@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ultimate Picture Palace — East Oxford Indie Cinema Evenings
@@ -697,7 +697,7 @@ URL:https://uppcinema.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-open-galleries-weekend-2027-02-06@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Free Open Galleries Trail: Ashmolean\, Modern Art Oxford & Pitt Rivers
@@ -707,7 +707,7 @@ URL:https://www.modernartoxford.org.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-horspath-parkrun-2027-02-06@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Horspath parkrun — Grass 5k near Headington
@@ -717,7 +717,7 @@ URL:https://www.parkrun.org.uk/horspath/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-uni-parks-parkrun-2027-02-06@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:University Parks parkrun — Free Saturday 5k + Café Social
@@ -727,7 +727,7 @@ URL:https://www.parkrun.org.uk/universityparks/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-hrr-social-run-2027-02-08@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Headington RoadRunners — Monday Social 5k
@@ -737,7 +737,7 @@ URL:https://www.hrr.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-02-09@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Headington Library — Language Café
@@ -747,7 +747,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6457d19b14e5@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Panel Discussion: 'Keeping people fed in a changing world'
@@ -757,7 +757,7 @@ URL:https://www.oxfordmartin.ox.ac.uk/events/keeping-people-fed
 END:VEVENT
 BEGIN:VEVENT
 UID:series-brookes-bouldering-headington-2027-02-10@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Oxford Brookes Climbing — Social Bouldering Nights
@@ -767,7 +767,7 @@ URL:https://www.brookes.ac.uk/brookes-sport/facilities/headington/climbing-wall
 END:VEVENT
 BEGIN:VEVENT
 UID:series-vishuddha-community-yoga-2027-02-11@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Vishuddha Yoga & WOCO — Community Yoga Classes
@@ -777,7 +777,7 @@ URL:https://www.vishuddhayoga.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-02-11@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -787,7 +787,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-02-11@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Botley Library — Adult Craft Club
@@ -797,7 +797,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-02-11@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Headington Library — The Thursday Library Club
@@ -807,7 +807,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-horspath-parkrun-2027-02-13@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Horspath parkrun — Grass 5k near Headington
@@ -817,7 +817,7 @@ URL:https://www.parkrun.org.uk/horspath/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-uni-parks-parkrun-2027-02-13@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:University Parks parkrun — Free Saturday 5k + Café Social
@@ -827,7 +827,7 @@ URL:https://www.parkrun.org.uk/universityparks/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-hrr-social-run-2027-02-15@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Headington RoadRunners — Monday Social 5k
@@ -837,7 +837,7 @@ URL:https://www.hrr.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-02-16@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Headington Library — Language Café
@@ -847,7 +847,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-02-17@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -857,7 +857,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-brookes-bouldering-headington-2027-02-17@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Oxford Brookes Climbing — Social Bouldering Nights
@@ -867,7 +867,7 @@ URL:https://www.brookes.ac.uk/brookes-sport/facilities/headington/climbing-wall
 END:VEVENT
 BEGIN:VEVENT
 UID:series-vishuddha-community-yoga-2027-02-18@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Vishuddha Yoga & WOCO — Community Yoga Classes
@@ -877,7 +877,7 @@ URL:https://www.vishuddhayoga.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-02-18@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -887,7 +887,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-02-18@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Botley Library — Adult Craft Club
@@ -897,7 +897,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-02-18@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Headington Library — The Thursday Library Club
@@ -907,7 +907,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-upp-indie-cinema-2027-02-19@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Ultimate Picture Palace — East Oxford Indie Cinema Evenings
@@ -917,7 +917,7 @@ URL:https://uppcinema.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-open-galleries-weekend-2027-02-20@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Free Open Galleries Trail: Ashmolean\, Modern Art Oxford & Pitt Rivers
@@ -927,7 +927,7 @@ URL:https://www.modernartoxford.org.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-horspath-parkrun-2027-02-20@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Horspath parkrun — Grass 5k near Headington
@@ -937,7 +937,7 @@ URL:https://www.parkrun.org.uk/horspath/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-uni-parks-parkrun-2027-02-20@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:University Parks parkrun — Free Saturday 5k + Café Social
@@ -947,7 +947,7 @@ URL:https://www.parkrun.org.uk/universityparks/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-hrr-social-run-2027-02-22@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Headington RoadRunners — Monday Social 5k
@@ -957,7 +957,7 @@ URL:https://www.hrr.org.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-lang-cafe-2027-02-23@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Headington Library — Language Café
@@ -967,7 +967,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-brookes-bouldering-headington-2027-02-24@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Oxford Brookes Climbing — Social Bouldering Nights
@@ -977,7 +977,7 @@ URL:https://www.brookes.ac.uk/brookes-sport/facilities/headington/climbing-wall
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e801ed193dcb@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Book talk: 'Pushback: How Four Industries Are Making Us Sick and How We Can Reclaim Control' by Prof Dame Theresa Marteau
@@ -987,7 +987,7 @@ URL:https://www.oxfordmartin.ox.ac.uk/events/pushback
 END:VEVENT
 BEGIN:VEVENT
 UID:series-vishuddha-community-yoga-2027-02-25@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Vishuddha Yoga & WOCO — Community Yoga Classes
@@ -997,7 +997,7 @@ URL:https://www.vishuddhayoga.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-blackbird-leys-craft-2027-02-25@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Blackbird Leys Library — Adult Craft Session
@@ -1007,7 +1007,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-botley-adult-craft-2027-02-25@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Botley Library — Adult Craft Club
@@ -1017,7 +1017,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries
 END:VEVENT
 BEGIN:VEVENT
 UID:series-headington-library-thursday-club-2027-02-25@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Headington Library — The Thursday Library Club
@@ -1027,7 +1027,7 @@ URL:https://www.oxfordshire.gov.uk/residents/leisure-and-culture/libraries/find-
 END:VEVENT
 BEGIN:VEVENT
 UID:series-horspath-parkrun-2027-02-27@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Horspath parkrun — Grass 5k near Headington
@@ -1037,7 +1037,7 @@ URL:https://www.parkrun.org.uk/horspath/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-uni-parks-parkrun-2027-02-27@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:University Parks parkrun — Free Saturday 5k + Café Social
@@ -1047,7 +1047,7 @@ URL:https://www.parkrun.org.uk/universityparks/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-ori-orientate-2027-03-03@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Oxford Robotics Institute — ORIentate Seminar Series
@@ -1057,7 +1057,7 @@ URL:https://ori.ox.ac.uk/oreintate-seminar/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-upp-indie-cinema-2027-03-05@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Ultimate Picture Palace — East Oxford Indie Cinema Evenings
@@ -1067,7 +1067,7 @@ URL:https://uppcinema.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:series-open-galleries-weekend-2027-03-06@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Free Open Galleries Trail: Ashmolean\, Modern Art Oxford & Pitt Rivers
@@ -1077,7 +1077,7 @@ URL:https://www.modernartoxford.org.uk/whats-on/
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-artweeks-2027-oxford@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270517
 SUMMARY:Oxfordshire Artweeks — Oxford City Open Studios
@@ -1087,7 +1087,7 @@ URL:https://www.artweeks.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-ox-openday-june-2027@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Oxford University Open Day (Summer Day 1)
@@ -1097,7 +1097,7 @@ URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-ox-openday-july-2027@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Oxford University Open Day (Summer Day 2)
@@ -1107,7 +1107,7 @@ URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-open-doors-sept-2027@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
 SUMMARY:Oxford Open Doors 2027 (Centenary Weekend)
@@ -1117,7 +1117,7 @@ URL:https://www.oxfordpreservation.org.uk/oxford-open-doors
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-ox-openday-sept-2027@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:Oxford University Open Day (September)
@@ -1127,7 +1127,7 @@ URL:https://www.ox.ac.uk/admissions/undergraduate/open-days-and-visits
 END:VEVENT
 BEGIN:VEVENT
 UID:milestone-if-oxford-oct-2027@oxford-radar.local
-DTSTAMP:20261219T124004Z
+DTSTAMP:20261220T124543Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271101
 SUMMARY:IF Oxford — Science & Ideas Festival
