@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:12:03Z",
+  "generated_at": "2026-12-26T13:37:15Z",
   "offline": false,
   "sources": [
     {
@@ -53,8 +53,9 @@
       "id": "old-fire-station",
       "name": "Arts at the Old Fire Station",
       "url": "https://oldfirestation.org.uk/whats-on/",
-      "status": "ok",
-      "fetched_count": 11
+      "status": "unavailable",
+      "fetched_count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "ovada",
