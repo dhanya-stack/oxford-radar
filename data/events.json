@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T15:21:01Z",
-  "today_london": "2026-12-29",
+  "generated_at": "2026-12-30T14:38:46Z",
+  "today_london": "2026-12-30",
   "home_area": "Headington (OX3)",
   "stats": {
-    "total_events": 113,
-    "live_fetched": 15,
+    "total_events": 114,
+    "live_fetched": 16,
     "milestones": 6,
     "free_events": 71
   },
@@ -1260,6 +1260,28 @@
       "source_url": "https://oldfirestation.org.uk/whats-on/oxford-improv-festival-the-dead-secrets-hickory-dickory-murder/",
       "kind": "live",
       "first_seen_at": "2026-12-27T13:50:19Z",
+      "time_slot": "afternoon",
+      "image": "assets/img/cat-gallery.jpg"
+    },
+    {
+      "id": "ev-7dd54496a7db",
+      "title": "Oxford Improv Festival: Awkward on Purpose with Anthony Errington (Awkward Actors)",
+      "category": "craft",
+      "cost_tier": "low",
+      "cost_label": "Check OFS page",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "time_label": "Friday 29 January 2027",
+      "venue": "Arts at the Old Fire Station, 40 George Street",
+      "area": "central",
+      "travel_from_headington": "15 min bus (400 / U1) from Headington",
+      "booking_required": true,
+      "plan_tip": "Old Fire Station listing (Comedy Improv Oxford Improv Festival January Workshops).",
+      "social_vibe": "Community arts hub",
+      "source_name": "Arts at the Old Fire Station",
+      "source_url": "https://oldfirestation.org.uk/whats-on/oxford-improv-festival-how-to-be-awkward/",
+      "kind": "live",
+      "first_seen_at": "2026-12-30T14:38:46Z",
       "time_slot": "afternoon",
       "image": "assets/img/cat-gallery.jpg"
     },
