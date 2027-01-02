@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T15:16:13Z",
-  "today_london": "2027-01-01",
+  "generated_at": "2027-01-02T13:58:38Z",
+  "today_london": "2027-01-02",
   "home_area": "Headington (OX3)",
   "stats": {
     "total_events": 114,
@@ -1264,9 +1264,9 @@
       "image": "assets/img/cat-gallery.jpg"
     },
     {
-      "id": "ev-7e6d2a35d3a7",
-      "title": "Oxford Improv Festival: Before the Song (Anthony Errington & Hugh Anderson)",
-      "category": "craft",
+      "id": "ev-2cacf12945d0",
+      "title": "Oxford Improv Festival: Awkward Actors Improv Spectacular!",
+      "category": "social",
       "cost_tier": "low",
       "cost_label": "Check OFS page",
       "start_date": "2027-01-29",
@@ -1276,12 +1276,12 @@
       "area": "central",
       "travel_from_headington": "15 min bus (400 / U1) from Headington",
       "booking_required": true,
-      "plan_tip": "Old Fire Station listing (Comedy Improv Music Oxford Improv Festival January Workshops).",
+      "plan_tip": "Old Fire Station listing (Comedy Improv Oxford Improv Festival January).",
       "social_vibe": "Community arts hub",
       "source_name": "Arts at the Old Fire Station",
-      "source_url": "https://oldfirestation.org.uk/whats-on/oxford-improv-festival-before-the-song-anthony-errington-hugh-anderson/",
+      "source_url": "https://oldfirestation.org.uk/whats-on/oxford-improv-festival-awkward-actors/",
       "kind": "live",
-      "first_seen_at": "2026-12-31T14:49:25Z",
+      "first_seen_at": "2027-01-02T13:58:38Z",
       "time_slot": "afternoon",
       "image": "assets/img/cat-gallery.jpg"
     },
